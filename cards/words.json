@@ -1,0 +1,10313 @@
+[
+{
+"id": "leverage",
+"w": "leverage",
+"hint": "verb",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "scrutinize",
+"w": "scrutinize",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "stakeholder",
+"w": "stakeholder",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "onboarding",
+"w": "onboarding",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "streamline",
+"w": "streamline",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "deliverable",
+"w": "deliverable",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "bottleneck",
+"w": "bottleneck",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "benchmark",
+"w": "benchmark",
+"hint": "noun",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "outsource",
+"w": "outsource",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "procurement",
+"w": "procurement",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "incentive",
+"w": "incentive",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "turnover",
+"w": "turnover",
+"hint": "staff",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "negotiate",
+"w": "negotiate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "bargaining-power",
+"w": "bargaining power",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "compromise",
+"w": "compromise",
+"hint": "noun",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "tender",
+"w": "tender",
+"hint": "noun: bid",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "subsidiary",
+"w": "subsidiary",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "merger",
+"w": "merger",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "takeover",
+"w": "takeover",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "acquisition",
+"w": "acquisition",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "overhead",
+"w": "overhead",
+"hint": "noun: costs",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "revenue-stream",
+"w": "revenue stream",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "niche",
+"w": "niche",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "viable",
+"w": "viable",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "feasible",
+"w": "feasible",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "scalable",
+"w": "scalable",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "disrupt",
+"w": "disrupt",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "pivot",
+"w": "pivot",
+"hint": "verb",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "traction",
+"w": "traction",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "churn",
+"w": "churn",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "retention",
+"w": "retention",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "upsell",
+"w": "upsell",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "pitch",
+"w": "pitch",
+"hint": "noun",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "pain-point",
+"w": "pain point",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "value-proposition",
+"w": "value proposition",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "go-to-market",
+"w": "go-to-market",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "rollout",
+"w": "rollout",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "milestone",
+"w": "milestone",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "contingency-plan",
+"w": "contingency plan",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "due-diligence",
+"w": "due diligence",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "accountability",
+"w": "accountability",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "delegate",
+"w": "delegate",
+"hint": "verb",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "micromanage",
+"w": "micromanage",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "empower",
+"w": "empower",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "alignment",
+"w": "alignment",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "consensus",
+"w": "consensus",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "buy-in",
+"w": "buy-in",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "liaise",
+"w": "liaise",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "spearhead",
+"w": "spearhead",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "oversee",
+"w": "oversee",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "supervise",
+"w": "supervise",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "facilitate",
+"w": "facilitate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "expedite",
+"w": "expedite",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "allocate",
+"w": "allocate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "prioritize",
+"w": "prioritize",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "backlog",
+"w": "backlog",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "workload",
+"w": "workload",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "understaffed",
+"w": "understaffed",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "redundant",
+"w": "redundant",
+"hint": "job loss",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "lay-off",
+"w": "lay off",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "dismiss",
+"w": "dismiss",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "recruit",
+"w": "recruit",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "headhunt",
+"w": "headhunt",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "probation-period",
+"w": "probation period",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "perk",
+"w": "perk",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "remuneration",
+"w": "remuneration",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "appraisal",
+"w": "appraisal",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "underperform",
+"w": "underperform",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "exceed",
+"w": "exceed",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "surpass",
+"w": "surpass",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "lag-behind",
+"w": "lag behind",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "saturated-market",
+"w": "saturated market",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "competitive-edge",
+"w": "competitive edge",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "first-mover",
+"w": "first mover",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "incumbent",
+"w": "incumbent",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "monopoly",
+"w": "monopoly",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "barrier-to-entry",
+"w": "barrier to entry",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "proprietary",
+"w": "proprietary",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "trademark",
+"w": "trademark",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "infringe",
+"w": "infringe",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "liability",
+"w": "liability",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "comply",
+"w": "comply",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "compliance",
+"w": "compliance",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "non-disclosure-agreement",
+"w": "non-disclosure agreement",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "clause",
+"w": "clause",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "binding",
+"w": "binding",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "terminate",
+"w": "terminate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "breach",
+"w": "breach",
+"hint": "noun: contract",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "lawsuit",
+"w": "lawsuit",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "settle",
+"w": "settle",
+"hint": "a dispute",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "arbitration",
+"w": "arbitration",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "stipulate",
+"w": "stipulate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "counteroffer",
+"w": "counteroffer",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "concession",
+"w": "concession",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "deadlock",
+"w": "deadlock",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "mutual",
+"w": "mutual",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "reciprocal",
+"w": "reciprocal",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "lucrative",
+"w": "lucrative",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "thrive",
+"w": "thrive",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "flourish",
+"w": "flourish",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "stagnate",
+"w": "stagnate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "downturn",
+"w": "downturn",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "insolvent",
+"w": "insolvent",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "restructure",
+"w": "restructure",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "turnaround",
+"w": "turnaround",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "synergy",
+"w": "synergy",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "diversify",
+"w": "diversify",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "consolidate",
+"w": "consolidate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "supply-chain",
+"w": "supply chain",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "logistics",
+"w": "logistics",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "shipment",
+"w": "shipment",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "invoice",
+"w": "invoice",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "inventory",
+"w": "inventory",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "shortage",
+"w": "shortage",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "surplus",
+"w": "surplus",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "fulfill",
+"w": "fulfill",
+"hint": "an order",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "warranty",
+"w": "warranty",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "refund",
+"w": "refund",
+"hint": "noun",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "credentials",
+"w": "credentials",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "track-record",
+"w": "track record",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "reputable",
+"w": "reputable",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "trustworthy",
+"w": "trustworthy",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "rapport",
+"w": "rapport",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "touch-base",
+"w": "touch base",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "follow-up",
+"w": "follow up",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "keynote",
+"w": "keynote",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "minutes",
+"w": "minutes",
+"hint": "of a meeting",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "brainstorm",
+"w": "brainstorm",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "hands-on",
+"w": "hands-on",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "proactive",
+"w": "proactive",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "resourceful",
+"w": "resourceful",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "entrepreneurial",
+"w": "entrepreneurial",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "venture",
+"w": "venture",
+"hint": "noun",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "bootstrap",
+"w": "bootstrap",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "equity-stake",
+"w": "equity stake",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "vesting",
+"w": "vesting",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "exit-strategy",
+"w": "exit strategy",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "runway",
+"w": "runway",
+"hint": "startup",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "burn-rate",
+"w": "burn rate",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "margin",
+"w": "margin",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "markup",
+"w": "markup",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "bulk-order",
+"w": "bulk order",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "foot-traffic",
+"w": "foot traffic",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "word-of-mouth",
+"w": "word of mouth",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "endorsement",
+"w": "endorsement",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "testimonial",
+"w": "testimonial",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "brand-awareness",
+"w": "brand awareness",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "outreach",
+"w": "outreach",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "cold-call",
+"w": "cold call",
+"hint": "",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "lead",
+"w": "lead",
+"hint": "noun: sales",
+"topic": "Business",
+"slug": "business"
+},
+{
+"id": "volatile",
+"w": "volatile",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "frugal",
+"w": "frugal",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "thrifty",
+"w": "thrifty",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "splurge",
+"w": "splurge",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "stingy",
+"w": "stingy",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "extravagant",
+"w": "extravagant",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "affordable",
+"w": "affordable",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "exorbitant",
+"w": "exorbitant",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "overpriced",
+"w": "overpriced",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bargain",
+"w": "bargain",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "haggle",
+"w": "haggle",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "inflation",
+"w": "inflation",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "deflation",
+"w": "deflation",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "recession",
+"w": "recession",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "austerity",
+"w": "austerity",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "fiscal",
+"w": "fiscal",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "monetary",
+"w": "monetary",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "stimulus",
+"w": "stimulus",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "deficit",
+"w": "deficit",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "sovereign-debt",
+"w": "sovereign debt",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "default",
+"w": "default",
+"hint": "verb: on a loan",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "creditor",
+"w": "creditor",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "debtor",
+"w": "debtor",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "collateral",
+"w": "collateral",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "mortgage",
+"w": "mortgage",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "down-payment",
+"w": "down payment",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "installment",
+"w": "installment",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "interest-rate",
+"w": "interest rate",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "compound-interest",
+"w": "compound interest",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "principal",
+"w": "principal",
+"hint": "noun: loan",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "overdraft",
+"w": "overdraft",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "withdraw",
+"w": "withdraw",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "deposit",
+"w": "deposit",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "savings-account",
+"w": "savings account",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "nest-egg",
+"w": "nest egg",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "windfall",
+"w": "windfall",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "inheritance",
+"w": "inheritance",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "inherit",
+"w": "inherit",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bequeath",
+"w": "bequeath",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "pension",
+"w": "pension",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "retirement",
+"w": "retirement",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "allowance",
+"w": "allowance",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "stipend",
+"w": "stipend",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "salary-bracket",
+"w": "salary bracket",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "disposable-income",
+"w": "disposable income",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "breadwinner",
+"w": "breadwinner",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "make-ends-meet",
+"w": "make ends meet",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "broke",
+"w": "broke",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "affluent",
+"w": "affluent",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "prosperous",
+"w": "prosperous",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "deprived",
+"w": "deprived",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "impoverished",
+"w": "impoverished",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "inequality",
+"w": "inequality",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "taxation",
+"w": "taxation",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "tax-evasion",
+"w": "tax evasion",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "loophole",
+"w": "loophole",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "levy",
+"w": "levy",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "tariff",
+"w": "tariff",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "sanction",
+"w": "sanction",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "subsidy",
+"w": "subsidy",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "subsidize",
+"w": "subsidize",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "embargo",
+"w": "embargo",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "commodity",
+"w": "commodity",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "asset",
+"w": "asset",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "net-worth",
+"w": "net worth",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "equity",
+"w": "equity",
+"hint": "shares",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "dividend",
+"w": "dividend",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bond",
+"w": "bond",
+"hint": "finance",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "yield",
+"w": "yield",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "portfolio",
+"w": "portfolio",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "hedge",
+"w": "hedge",
+"hint": "verb",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "speculate",
+"w": "speculate",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bubble",
+"w": "bubble",
+"hint": "economy",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "plummet",
+"w": "plummet",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "soar",
+"w": "soar",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "surge",
+"w": "surge",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "skyrocket",
+"w": "skyrocket",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "dip",
+"w": "dip",
+"hint": "noun",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "rebound",
+"w": "rebound",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "plateau",
+"w": "plateau",
+"hint": "verb",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "fluctuate",
+"w": "fluctuate",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "steady",
+"w": "steady",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "sluggish",
+"w": "sluggish",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "buoyant",
+"w": "buoyant",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "robust",
+"w": "robust",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "resilient",
+"w": "resilient",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bullish",
+"w": "bullish",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bearish",
+"w": "bearish",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "undervalued",
+"w": "undervalued",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "lump-sum",
+"w": "lump sum",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "reimburse",
+"w": "reimburse",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "expenditure",
+"w": "expenditure",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "outlay",
+"w": "outlay",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "budget",
+"w": "budget",
+"hint": "verb",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "cut-back-on",
+"w": "cut back on",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "squander",
+"w": "squander",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "scrape-by",
+"w": "scrape by",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "pay-off",
+"w": "pay off",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "write-off",
+"w": "write off",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "chip-in",
+"w": "chip in",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "split-the-bill",
+"w": "split the bill",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "fee",
+"w": "fee",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "surcharge",
+"w": "surcharge",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "hidden-cost",
+"w": "hidden cost",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "currency",
+"w": "currency",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "exchange-rate",
+"w": "exchange rate",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "counterfeit",
+"w": "counterfeit",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "launder",
+"w": "launder",
+"hint": "money",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "embezzle",
+"w": "embezzle",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "fraud",
+"w": "fraud",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "scam",
+"w": "scam",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bribe",
+"w": "bribe",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bail-out",
+"w": "bail out",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "bankruptcy",
+"w": "bankruptcy",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "insure",
+"w": "insure",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "premium",
+"w": "premium",
+"hint": "noun: insurance",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "payout",
+"w": "payout",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "valuation",
+"w": "valuation",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "liquidity",
+"w": "liquidity",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "liquid-assets",
+"w": "liquid assets",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "cash-flow",
+"w": "cash flow",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "break-even",
+"w": "break even",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "profitability",
+"w": "profitability",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "accrue",
+"w": "accrue",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "amount-to",
+"w": "amount to",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "tally",
+"w": "tally",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "estimate",
+"w": "estimate",
+"hint": "verb",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "ballpark-figure",
+"w": "ballpark figure",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "scarce",
+"w": "scarce",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "scarcity",
+"w": "scarcity",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "abundance",
+"w": "abundance",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "consumption",
+"w": "consumption",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "purchasing-power",
+"w": "purchasing power",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "cost-of-living",
+"w": "cost of living",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "gross",
+"w": "gross",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "net",
+"w": "net",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "workforce",
+"w": "workforce",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "unemployment-benefits",
+"w": "unemployment benefits",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "labor-shortage",
+"w": "labor shortage",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "gig-economy",
+"w": "gig economy",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "supply-and-demand",
+"w": "supply and demand",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "trade-off",
+"w": "trade-off",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "downside",
+"w": "downside",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "upside",
+"w": "upside",
+"hint": "",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "stake",
+"w": "stake",
+"hint": "noun: risk",
+"topic": "Money & economy",
+"slug": "money"
+},
+{
+"id": "hypothesis",
+"w": "hypothesis",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "plausible",
+"w": "plausible",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "bias",
+"w": "bias",
+"hint": "noun",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "empirical",
+"w": "empirical",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "evidence",
+"w": "evidence",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "conclusive",
+"w": "conclusive",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "inconclusive",
+"w": "inconclusive",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "correlate",
+"w": "correlate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "correlation",
+"w": "correlation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "causation",
+"w": "causation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "coincidence",
+"w": "coincidence",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "variable",
+"w": "variable",
+"hint": "noun",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "control-group",
+"w": "control group",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "placebo",
+"w": "placebo",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "peer-review",
+"w": "peer review",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "replicate",
+"w": "replicate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "reproducible",
+"w": "reproducible",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "methodology",
+"w": "methodology",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "sample-size",
+"w": "sample size",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "outlier",
+"w": "outlier",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "margin-of-error",
+"w": "margin of error",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "anomaly",
+"w": "anomaly",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "discrepancy",
+"w": "discrepancy",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "deviation",
+"w": "deviation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "approximate",
+"w": "approximate",
+"hint": "adjective",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "precise",
+"w": "precise",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "accurate",
+"w": "accurate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "rigorous",
+"w": "rigorous",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "valid",
+"w": "valid",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "refute",
+"w": "refute",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "debunk",
+"w": "debunk",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "disprove",
+"w": "disprove",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "verify",
+"w": "verify",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "substantiate",
+"w": "substantiate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "underpin",
+"w": "underpin",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "infer",
+"w": "infer",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "deduce",
+"w": "deduce",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "extrapolate",
+"w": "extrapolate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "assumption",
+"w": "assumption",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "premise",
+"w": "premise",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "paradigm",
+"w": "paradigm",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "breakthrough",
+"w": "breakthrough",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "groundbreaking",
+"w": "groundbreaking",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "pioneering",
+"w": "pioneering",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "phenomenon",
+"w": "phenomenon",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "observe",
+"w": "observe",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "detect",
+"w": "detect",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "trace",
+"w": "trace",
+"hint": "noun: small amount",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "calibrate",
+"w": "calibrate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "quantify",
+"w": "quantify",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "negligible",
+"w": "negligible",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "substantial",
+"w": "substantial",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "magnitude",
+"w": "magnitude",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "threshold",
+"w": "threshold",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "ratio",
+"w": "ratio",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "proportional",
+"w": "proportional",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "exponential",
+"w": "exponential",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "linear",
+"w": "linear",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "equation",
+"w": "equation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "molecule",
+"w": "molecule",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "compound",
+"w": "compound",
+"hint": "noun: chemistry",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "dissolve",
+"w": "dissolve",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "solvent",
+"w": "solvent",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "evaporate",
+"w": "evaporate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "condense",
+"w": "condense",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "solidify",
+"w": "solidify",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "boiling-point",
+"w": "boiling point",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "friction",
+"w": "friction",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "momentum",
+"w": "momentum",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "velocity",
+"w": "velocity",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "density",
+"w": "density",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "buoyancy",
+"w": "buoyancy",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "radiation",
+"w": "radiation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "conductive",
+"w": "conductive",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "insulate",
+"w": "insulate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "particle",
+"w": "particle",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "nucleus",
+"w": "nucleus",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "organism",
+"w": "organism",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "species",
+"w": "species",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "habitat",
+"w": "habitat",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "extinct",
+"w": "extinct",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "endangered",
+"w": "endangered",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "biodiversity",
+"w": "biodiversity",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "ecosystem",
+"w": "ecosystem",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "predator",
+"w": "predator",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "prey",
+"w": "prey",
+"hint": "noun",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "evolve",
+"w": "evolve",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "adapt",
+"w": "adapt",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "mutation",
+"w": "mutation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "inherited-trait",
+"w": "inherited trait",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "gene-editing",
+"w": "gene editing",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "cell-membrane",
+"w": "cell membrane",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "tissue",
+"w": "tissue",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "pathogen",
+"w": "pathogen",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "immune",
+"w": "immune",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "immunity",
+"w": "immunity",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "vaccine",
+"w": "vaccine",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "contagious",
+"w": "contagious",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "outbreak",
+"w": "outbreak",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "fermentation",
+"w": "fermentation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "photosynthesis",
+"w": "photosynthesis",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "metabolism",
+"w": "metabolism",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "enzyme",
+"w": "enzyme",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "nutrient",
+"w": "nutrient",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "erosion",
+"w": "erosion",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "sediment",
+"w": "sediment",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "tectonic",
+"w": "tectonic",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "eruption",
+"w": "eruption",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "seismic",
+"w": "seismic",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "drought",
+"w": "drought",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "emission",
+"w": "emission",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "greenhouse-effect",
+"w": "greenhouse effect",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "carbon-footprint",
+"w": "carbon footprint",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "renewable",
+"w": "renewable",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "depletion",
+"w": "depletion",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "deforestation",
+"w": "deforestation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "contaminate",
+"w": "contaminate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "toxic",
+"w": "toxic",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "inert",
+"w": "inert",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "combustion",
+"w": "combustion",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "catalyst",
+"w": "catalyst",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "trigger",
+"w": "trigger",
+"hint": "verb",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "byproduct",
+"w": "byproduct",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "residue",
+"w": "residue",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "orbit",
+"w": "orbit",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "celestial",
+"w": "celestial",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "eclipse",
+"w": "eclipse",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "specimen",
+"w": "specimen",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "dissect",
+"w": "dissect",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "simulation",
+"w": "simulation",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "probability",
+"w": "probability",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "statistically-significant",
+"w": "statistically significant",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "shed-light-on",
+"w": "shed light on",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "elusive",
+"w": "elusive",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "intricate",
+"w": "intricate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "underlying",
+"w": "underlying",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "inherent",
+"w": "inherent",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "innate",
+"w": "innate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "dormant",
+"w": "dormant",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "transient",
+"w": "transient",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "sparse",
+"w": "sparse",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "uniform",
+"w": "uniform",
+"hint": "adjective",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "diffuse",
+"w": "diffuse",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "permeate",
+"w": "permeate",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "attribute",
+"w": "attribute",
+"hint": "verb",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "interdisciplinary",
+"w": "interdisciplinary",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "unprecedented",
+"w": "unprecedented",
+"hint": "",
+"topic": "Science",
+"slug": "science"
+},
+{
+"id": "ubiquitous",
+"w": "ubiquitous",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "cutting-edge",
+"w": "cutting-edge",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "state-of-the-art",
+"w": "state-of-the-art",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "obsolete",
+"w": "obsolete",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "outdated",
+"w": "outdated",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "legacy-system",
+"w": "legacy system",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "user-friendly",
+"w": "user-friendly",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "intuitive",
+"w": "intuitive",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "seamless",
+"w": "seamless",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "clunky",
+"w": "clunky",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "glitch",
+"w": "glitch",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "bug",
+"w": "bug",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "malfunction",
+"w": "malfunction",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "crash",
+"w": "crash",
+"hint": "computer",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "freeze",
+"w": "freeze",
+"hint": "computer",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "troubleshoot",
+"w": "troubleshoot",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "workaround",
+"w": "workaround",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "patch",
+"w": "patch",
+"hint": "noun",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "backward-compatible",
+"w": "backward compatible",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "interoperable",
+"w": "interoperable",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "deploy",
+"w": "deploy",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "implement",
+"w": "implement",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "integrate",
+"w": "integrate",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "integration",
+"w": "integration",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "automate",
+"w": "automate",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "algorithm",
+"w": "algorithm",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "machine-learning",
+"w": "machine learning",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "neural-network",
+"w": "neural network",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "training-data",
+"w": "training data",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "artificial-intelligence",
+"w": "artificial intelligence",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "hallucinate",
+"w": "hallucinate",
+"hint": "AI",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "prompt",
+"w": "prompt",
+"hint": "noun",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "bandwidth",
+"w": "bandwidth",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "latency",
+"w": "latency",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "throughput",
+"w": "throughput",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "encrypt",
+"w": "encrypt",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "firewall",
+"w": "firewall",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "phishing",
+"w": "phishing",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "malware",
+"w": "malware",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "ransomware",
+"w": "ransomware",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "data-breach",
+"w": "data breach",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "vulnerability",
+"w": "vulnerability",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "exploit",
+"w": "exploit",
+"hint": "noun: security",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "password-manager",
+"w": "password manager",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "two-factor-authentication",
+"w": "two-factor authentication",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "privacy-policy",
+"w": "privacy policy",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "consent",
+"w": "consent",
+"hint": "noun",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "surveillance",
+"w": "surveillance",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "tracking",
+"w": "tracking",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "anonymize",
+"w": "anonymize",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "sensitive-data",
+"w": "sensitive data",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "cloud-storage",
+"w": "cloud storage",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "back-up",
+"w": "back up",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "sync",
+"w": "sync",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "retrieve",
+"w": "retrieve",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "repository",
+"w": "repository",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "version-control",
+"w": "version control",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "open-source",
+"w": "open source",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "dependency",
+"w": "dependency",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "framework",
+"w": "framework",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "interface",
+"w": "interface",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "plug-in",
+"w": "plug-in",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "feature-creep",
+"w": "feature creep",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "prototype",
+"w": "prototype",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "iterate",
+"w": "iterate",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "iteration",
+"w": "iteration",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "beta-version",
+"w": "beta version",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "scalability",
+"w": "scalability",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "uptime",
+"w": "uptime",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "outage",
+"w": "outage",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "downtime",
+"w": "downtime",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "redundancy",
+"w": "redundancy",
+"hint": "technical",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "maintenance",
+"w": "maintenance",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "processor",
+"w": "processor",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "semiconductor",
+"w": "semiconductor",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "circuit",
+"w": "circuit",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "wearable",
+"w": "wearable",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "resolution",
+"w": "resolution",
+"hint": "screen",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "pixelated",
+"w": "pixelated",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "peripheral",
+"w": "peripheral",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "tether",
+"w": "tether",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "charge",
+"w": "charge",
+"hint": "verb: battery",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "wire",
+"w": "wire",
+"hint": "noun",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "power-grid",
+"w": "power grid",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "rechargeable",
+"w": "rechargeable",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "power-outage",
+"w": "power outage",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "autonomous",
+"w": "autonomous",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "self-driving",
+"w": "self-driving",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "robotics",
+"w": "robotics",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "assembly-line",
+"w": "assembly line",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "additive-manufacturing",
+"w": "additive manufacturing",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "blueprint",
+"w": "blueprint",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "retrofit",
+"w": "retrofit",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "innovative",
+"w": "innovative",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "disruptive",
+"w": "disruptive",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "game-changer",
+"w": "game changer",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "early-adopter",
+"w": "early adopter",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "tech-savvy",
+"w": "tech-savvy",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "digital-native",
+"w": "digital native",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "digital-divide",
+"w": "digital divide",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "screen-time",
+"w": "screen time",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "clickbait",
+"w": "clickbait",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "go-viral",
+"w": "go viral",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "influencer",
+"w": "influencer",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "troll",
+"w": "troll",
+"hint": "noun",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "deepfake",
+"w": "deepfake",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "misinformation",
+"w": "misinformation",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "moderate",
+"w": "moderate",
+"hint": "verb: content",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "content-moderation",
+"w": "content moderation",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "chatbot",
+"w": "chatbot",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "virtual-reality",
+"w": "virtual reality",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "augmented-reality",
+"w": "augmented reality",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "immersive",
+"w": "immersive",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "paywall",
+"w": "paywall",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "freemium",
+"w": "freemium",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "planned-obsolescence",
+"w": "planned obsolescence",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "tinker",
+"w": "tinker",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "gadget",
+"w": "gadget",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "contraption",
+"w": "contraption",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "configure",
+"w": "configure",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "customize",
+"w": "customize",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "toggle",
+"w": "toggle",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "default-setting",
+"w": "default setting",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "compress",
+"w": "compress",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "crop",
+"w": "crop",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "render",
+"w": "render",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "compile",
+"w": "compile",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "debug",
+"w": "debug",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "optimize",
+"w": "optimize",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "sleek",
+"w": "sleek",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "bulky",
+"w": "bulky",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "sturdy",
+"w": "sturdy",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "rugged",
+"w": "rugged",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "foolproof",
+"w": "foolproof",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "tamper-with",
+"w": "tamper with",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "hack",
+"w": "hack",
+"hint": "verb",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "bypass",
+"w": "bypass",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "trade-secret",
+"w": "trade secret",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "patent",
+"w": "patent",
+"hint": "",
+"topic": "Technology",
+"slug": "tech"
+},
+{
+"id": "errand",
+"w": "errand",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "chore",
+"w": "chore",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "procrastinate",
+"w": "procrastinate",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "commute",
+"w": "commute",
+"hint": "verb",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "rush-hour",
+"w": "rush hour",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "detour",
+"w": "detour",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "pothole",
+"w": "pothole",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "pedestrian",
+"w": "pedestrian",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "carpool",
+"w": "carpool",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "run-late",
+"w": "run late",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "oversleep",
+"w": "oversleep",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "snooze",
+"w": "snooze",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "tidy-up",
+"w": "tidy up",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "declutter",
+"w": "declutter",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "clutter",
+"w": "clutter",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "spotless",
+"w": "spotless",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stain",
+"w": "stain",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "spill",
+"w": "spill",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wipe",
+"w": "wipe",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "mop",
+"w": "mop",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "scrub",
+"w": "scrub",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "sweep",
+"w": "sweep",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "dust",
+"w": "dust",
+"hint": "verb",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "iron",
+"w": "iron",
+"hint": "verb",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wrinkled",
+"w": "wrinkled",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "shrink",
+"w": "shrink",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "faded",
+"w": "faded",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "worn-out",
+"w": "worn out",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "threadbare",
+"w": "threadbare",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drain",
+"w": "drain",
+"hint": "noun",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "clogged",
+"w": "clogged",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "leak",
+"w": "leak",
+"hint": "noun",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "faucet",
+"w": "faucet",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "plumber",
+"w": "plumber",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "handyman",
+"w": "handyman",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "renovate",
+"w": "renovate",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "furnish",
+"w": "furnish",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "cozy",
+"w": "cozy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "spacious",
+"w": "spacious",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "cramped",
+"w": "cramped",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drafty",
+"w": "drafty",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stuffy",
+"w": "stuffy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "humid",
+"w": "humid",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "chilly",
+"w": "chilly",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "scorching",
+"w": "scorching",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drizzle",
+"w": "drizzle",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "downpour",
+"w": "downpour",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "slippery",
+"w": "slippery",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "landlord",
+"w": "landlord",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "tenant",
+"w": "tenant",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "lease",
+"w": "lease",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "rent-out",
+"w": "rent out",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "utilities",
+"w": "utilities",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "sublet",
+"w": "sublet",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "move-in",
+"w": "move in",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "outskirts",
+"w": "outskirts",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stock-up-on",
+"w": "stock up on",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "run-out-of",
+"w": "run out of",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "leftovers",
+"w": "leftovers",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "expired",
+"w": "expired",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stale",
+"w": "stale",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "moldy",
+"w": "moldy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "ripe",
+"w": "ripe",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "bland",
+"w": "bland",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "savory",
+"w": "savory",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "chewy",
+"w": "chewy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "tender-everyday",
+"w": "tender",
+"hint": "meat",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "greasy",
+"w": "greasy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "nutritious",
+"w": "nutritious",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wholesome",
+"w": "wholesome",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "appetite",
+"w": "appetite",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "craving",
+"w": "craving",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "starving",
+"w": "starving",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stuffed",
+"w": "stuffed",
+"hint": "full",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "nibble",
+"w": "nibble",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "gulp",
+"w": "gulp",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "peel",
+"w": "peel",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "grate",
+"w": "grate",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stir",
+"w": "stir",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "simmer",
+"w": "simmer",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "roast",
+"w": "roast",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "season",
+"w": "season",
+"hint": "verb",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "garnish",
+"w": "garnish",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "takeout",
+"w": "takeout",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "potluck",
+"w": "potluck",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "sweet-tooth",
+"w": "sweet tooth",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "picky",
+"w": "picky",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "grumpy",
+"w": "grumpy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drowsy",
+"w": "drowsy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "restless",
+"w": "restless",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "take-a-nap",
+"w": "take a nap",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "unwind",
+"w": "unwind",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wind-down",
+"w": "wind down",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "catch-up-with",
+"w": "catch up with",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "bump-into",
+"w": "bump into",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drop-by",
+"w": "drop by",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "pick-up",
+"w": "pick up",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "drop-off",
+"w": "drop off",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "look-after",
+"w": "look after",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "babysit",
+"w": "babysit",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "toddler",
+"w": "toddler",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "upbringing",
+"w": "upbringing",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "chaperone",
+"w": "chaperone",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "household",
+"w": "household",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "in-laws",
+"w": "in-laws",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "spouse",
+"w": "spouse",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "get-along-with",
+"w": "get along with",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "fall-out-with",
+"w": "fall out with",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "make-up",
+"w": "make up",
+"hint": "after a fight",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "housewarming",
+"w": "housewarming",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "get-together",
+"w": "get-together",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "rsvp",
+"w": "RSVP",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "host",
+"w": "host",
+"hint": "verb",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wrap",
+"w": "wrap",
+"hint": "a gift",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "reschedule",
+"w": "reschedule",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "call-off",
+"w": "call off",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "put-off",
+"w": "put off",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wait-in-line",
+"w": "wait in line",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "customer-service",
+"w": "customer service",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "return-policy",
+"w": "return policy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "fitting-room",
+"w": "fitting room",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "baggy",
+"w": "baggy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "snug",
+"w": "snug",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "outfit",
+"w": "outfit",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "hem",
+"w": "hem",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "zipper",
+"w": "zipper",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "sprain",
+"w": "sprain",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "bruise",
+"w": "bruise",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "sore-throat",
+"w": "sore throat",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "prescription",
+"w": "prescription",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "over-the-counter",
+"w": "over-the-counter",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "pharmacist",
+"w": "pharmacist",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "checkup",
+"w": "checkup",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "filling",
+"w": "filling",
+"hint": "tooth",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "wear-off",
+"w": "wear off",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "layover",
+"w": "layover",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "itinerary",
+"w": "itinerary",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "carry-on",
+"w": "carry-on",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "stranded",
+"w": "stranded",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "off-the-beaten-path",
+"w": "off the beaten path",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "jet-lag",
+"w": "jet lag",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "accommodation",
+"w": "accommodation",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "amenities",
+"w": "amenities",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "outlet",
+"w": "outlet",
+"hint": "electric",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "flashlight",
+"w": "flashlight",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "spare",
+"w": "spare",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "handy",
+"w": "handy",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "makeshift",
+"w": "makeshift",
+"hint": "",
+"topic": "Everyday life",
+"slug": "everyday"
+},
+{
+"id": "underwhelming",
+"w": "underwhelming",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "overrated",
+"w": "overrated",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "underrated",
+"w": "underrated",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "gimmick",
+"w": "gimmick",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "hype",
+"w": "hype",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "blockbuster",
+"w": "blockbuster",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "sequel",
+"w": "sequel",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "prequel",
+"w": "prequel",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "spin-off",
+"w": "spin-off",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "plot-twist",
+"w": "plot twist",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "cliffhanger",
+"w": "cliffhanger",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "spoiler",
+"w": "spoiler",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "binge-watch",
+"w": "binge-watch",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "cast",
+"w": "cast",
+"hint": "noun",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "lead-role",
+"w": "lead role",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "supporting-role",
+"w": "supporting role",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "cameo",
+"w": "cameo",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "audition",
+"w": "audition",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "rehearsal",
+"w": "rehearsal",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "rehearse",
+"w": "rehearse",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "script",
+"w": "script",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "screenplay",
+"w": "screenplay",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "storyline",
+"w": "storyline",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "protagonist",
+"w": "protagonist",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "antagonist",
+"w": "antagonist",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "villain",
+"w": "villain",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "sidekick",
+"w": "sidekick",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "narrator",
+"w": "narrator",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "narrative",
+"w": "narrative",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "suspense",
+"w": "suspense",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "gripping",
+"w": "gripping",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "riveting",
+"w": "riveting",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "tedious",
+"w": "tedious",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "predictable",
+"w": "predictable",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "far-fetched",
+"w": "far-fetched",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "cheesy",
+"w": "cheesy",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "heartwarming",
+"w": "heartwarming",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "tear-jerker",
+"w": "tear-jerker",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "hilarious",
+"w": "hilarious",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "witty",
+"w": "witty",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "deadpan",
+"w": "deadpan",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "slapstick",
+"w": "slapstick",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "satire",
+"w": "satire",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "parody",
+"w": "parody",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "pun",
+"w": "pun",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "punchline",
+"w": "punchline",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "stand-up-comedy",
+"w": "stand-up comedy",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "heckle",
+"w": "heckle",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "improvise",
+"w": "improvise",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "applause",
+"w": "applause",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "standing-ovation",
+"w": "standing ovation",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "encore",
+"w": "encore",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "venue",
+"w": "venue",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "gig",
+"w": "gig",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "lineup",
+"w": "lineup",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "headliner",
+"w": "headliner",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "opening-act",
+"w": "opening act",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "sold-out",
+"w": "sold out",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "box-office",
+"w": "box office",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "premiere",
+"w": "premiere",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "screening",
+"w": "screening",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "soundtrack",
+"w": "soundtrack",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "score",
+"w": "score",
+"hint": "noun: film music",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "catchy",
+"w": "catchy",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "tune",
+"w": "tune",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "lyrics",
+"w": "lyrics",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "beat",
+"w": "beat",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "mainstream",
+"w": "mainstream",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "indie",
+"w": "indie",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "cult-following",
+"w": "cult following",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "fan-base",
+"w": "fan base",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "acclaimed",
+"w": "acclaimed",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "masterpiece",
+"w": "masterpiece",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "flop",
+"w": "flop",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "rave-review",
+"w": "rave review",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "scathing",
+"w": "scathing",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "lukewarm",
+"w": "lukewarm",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "highbrow",
+"w": "highbrow",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "lowbrow",
+"w": "lowbrow",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "guilty-pleasure",
+"w": "guilty pleasure",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "nostalgic",
+"w": "nostalgic",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "throwback",
+"w": "throwback",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "iconic",
+"w": "iconic",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "timeless",
+"w": "timeless",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "dated",
+"w": "dated",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "remake",
+"w": "remake",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "page-turner",
+"w": "page-turner",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "anthology",
+"w": "anthology",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "memoir",
+"w": "memoir",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "excerpt",
+"w": "excerpt",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "foreword",
+"w": "foreword",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "plagiarism",
+"w": "plagiarism",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "copyright",
+"w": "copyright",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "royalties",
+"w": "royalties",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "exhibition",
+"w": "exhibition",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "curator",
+"w": "curator",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "sculpture",
+"w": "sculpture",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "still-life",
+"w": "still life",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "brushstroke",
+"w": "brushstroke",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "abstract-art",
+"w": "abstract art",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "avant-garde",
+"w": "avant-garde",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "portray",
+"w": "portray",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "depict",
+"w": "depict",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "evoke",
+"w": "evoke",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "provoke",
+"w": "provoke",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "thought-provoking",
+"w": "thought-provoking",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "captivating",
+"w": "captivating",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "mesmerizing",
+"w": "mesmerizing",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "enthralling",
+"w": "enthralling",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "breathtaking",
+"w": "breathtaking",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "stunning",
+"w": "stunning",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "exquisite",
+"w": "exquisite",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "mediocre",
+"w": "mediocre",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "subtle",
+"w": "subtle",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "over-the-top",
+"w": "over the top",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "larger-than-life",
+"w": "larger than life",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "paparazzi",
+"w": "paparazzi",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "tabloid",
+"w": "tabloid",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "gossip",
+"w": "gossip",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "scandal",
+"w": "scandal",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "stardom",
+"w": "stardom",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "rise-to-fame",
+"w": "rise to fame",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "fall-from-grace",
+"w": "fall from grace",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "spotlight",
+"w": "spotlight",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "typecast",
+"w": "typecast",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "stunt",
+"w": "stunt",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "prop",
+"w": "prop",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "backdrop",
+"w": "backdrop",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "footage",
+"w": "footage",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "subtitle",
+"w": "subtitle",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "dub",
+"w": "dub",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "voice-over",
+"w": "voice-over",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "documentary",
+"w": "documentary",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "sitcom",
+"w": "sitcom",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "season-finale",
+"w": "season finale",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "host-culture",
+"w": "host",
+"hint": "noun: TV",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "contestant",
+"w": "contestant",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "spectator",
+"w": "spectator",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "tournament",
+"w": "tournament",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "underdog",
+"w": "underdog",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "spectacle",
+"w": "spectacle",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "pastime",
+"w": "pastime",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "bluff",
+"w": "bluff",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "craze",
+"w": "craze",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "fad",
+"w": "fad",
+"hint": "",
+"topic": "Entertainment & culture",
+"slug": "culture"
+},
+{
+"id": "ballot",
+"w": "ballot",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "constituency",
+"w": "constituency",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "constituent",
+"w": "constituent",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "candidate",
+"w": "candidate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "campaign-trail",
+"w": "campaign trail",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "turnout",
+"w": "turnout",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "swing-voter",
+"w": "swing voter",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "landslide-victory",
+"w": "landslide victory",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "runoff",
+"w": "runoff",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "coalition",
+"w": "coalition",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "opposition",
+"w": "opposition",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "inaugurate",
+"w": "inaugurate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "bill",
+"w": "bill",
+"hint": "law",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "legislation",
+"w": "legislation",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "legislature",
+"w": "legislature",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "enact",
+"w": "enact",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "repeal",
+"w": "repeal",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "amend",
+"w": "amend",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "amendment",
+"w": "amendment",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "ratify",
+"w": "ratify",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "veto",
+"w": "veto",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "lobby",
+"w": "lobby",
+"hint": "verb",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "lobbyist",
+"w": "lobbyist",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "grassroots",
+"w": "grassroots",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "activist",
+"w": "activist",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "rally",
+"w": "rally",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "riot",
+"w": "riot",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "unrest",
+"w": "unrest",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "uprising",
+"w": "uprising",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "crackdown",
+"w": "crackdown",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "curfew",
+"w": "curfew",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "censorship",
+"w": "censorship",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "propaganda",
+"w": "propaganda",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "rhetoric",
+"w": "rhetoric",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "populism",
+"w": "populism",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "partisan",
+"w": "partisan",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "bipartisan",
+"w": "bipartisan",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "polarized",
+"w": "polarized",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "divisive",
+"w": "divisive",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "contentious",
+"w": "contentious",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "controversial",
+"w": "controversial",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "backlash",
+"w": "backlash",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "outcry",
+"w": "outcry",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "outrage",
+"w": "outrage",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "stance",
+"w": "stance",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "ideology",
+"w": "ideology",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "left-leaning",
+"w": "left-leaning",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "progressive",
+"w": "progressive",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "radical",
+"w": "radical",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "extremist",
+"w": "extremist",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "moderate-society",
+"w": "moderate",
+"hint": "adjective",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "pragmatic",
+"w": "pragmatic",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "idealistic",
+"w": "idealistic",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "sovereignty",
+"w": "sovereignty",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "treaty",
+"w": "treaty",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "alliance",
+"w": "alliance",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "ally",
+"w": "ally",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "adversary",
+"w": "adversary",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "diplomacy",
+"w": "diplomacy",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "summit",
+"w": "summit",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "ceasefire",
+"w": "ceasefire",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "truce",
+"w": "truce",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "escalate",
+"w": "escalate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "de-escalate",
+"w": "de-escalate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "deterrent",
+"w": "deterrent",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "retaliate",
+"w": "retaliate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "invade",
+"w": "invade",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "invasion",
+"w": "invasion",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "occupation",
+"w": "occupation",
+"hint": "military",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "refugee",
+"w": "refugee",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "asylum",
+"w": "asylum",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "displaced",
+"w": "displaced",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "immigrant",
+"w": "immigrant",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "citizenship",
+"w": "citizenship",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "naturalize",
+"w": "naturalize",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "deport",
+"w": "deport",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "discrimination",
+"w": "discrimination",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "prejudice",
+"w": "prejudice",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "stereotype",
+"w": "stereotype",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "stigma",
+"w": "stigma",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "marginalized",
+"w": "marginalized",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "underprivileged",
+"w": "underprivileged",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "disadvantaged",
+"w": "disadvantaged",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "equity-society",
+"w": "equity",
+"hint": "fairness",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "affirmative-action",
+"w": "affirmative action",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "civil-rights",
+"w": "civil rights",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "liberty",
+"w": "liberty",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "oppression",
+"w": "oppression",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "tyranny",
+"w": "tyranny",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "dictatorship",
+"w": "dictatorship",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "authoritarian",
+"w": "authoritarian",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "regime",
+"w": "regime",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "overthrow",
+"w": "overthrow",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "coup",
+"w": "coup",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "corrupt",
+"w": "corrupt",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "accountable",
+"w": "accountable",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "whistleblower",
+"w": "whistleblower",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "leak-society",
+"w": "leak",
+"hint": "verb: information",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "cover-up",
+"w": "cover-up",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "allegation",
+"w": "allegation",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "allege",
+"w": "allege",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "accuse",
+"w": "accuse",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "testify",
+"w": "testify",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "verdict",
+"w": "verdict",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "convict",
+"w": "convict",
+"hint": "verb",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "acquit",
+"w": "acquit",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "sentence",
+"w": "sentence",
+"hint": "verb",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "imprison",
+"w": "imprison",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "parole",
+"w": "parole",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "probation",
+"w": "probation",
+"hint": "law",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "deter",
+"w": "deter",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "offender",
+"w": "offender",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "felony",
+"w": "felony",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "misdemeanor",
+"w": "misdemeanor",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "law-enforcement",
+"w": "law enforcement",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "jurisdiction",
+"w": "jurisdiction",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "constitution",
+"w": "constitution",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "unconstitutional",
+"w": "unconstitutional",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "uphold",
+"w": "uphold",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "mandate",
+"w": "mandate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "bureaucracy",
+"w": "bureaucracy",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "red-tape",
+"w": "red tape",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "municipality",
+"w": "municipality",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "public-transit",
+"w": "public transit",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "infrastructure",
+"w": "infrastructure",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "housing-shortage",
+"w": "housing shortage",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "homelessness",
+"w": "homelessness",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "gentrification",
+"w": "gentrification",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "urban-sprawl",
+"w": "urban sprawl",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "welfare-state",
+"w": "welfare state",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "social-safety-net",
+"w": "social safety net",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "demographic",
+"w": "demographic",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "aging-population",
+"w": "aging population",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "census",
+"w": "census",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "philanthropy",
+"w": "philanthropy",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "community-service",
+"w": "community service",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "civic-duty",
+"w": "civic duty",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "social-mobility",
+"w": "social mobility",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "upheaval",
+"w": "upheaval",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "status-quo",
+"w": "status quo",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "precedent",
+"w": "precedent",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "implications",
+"w": "implications",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "far-reaching",
+"w": "far-reaching",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "alleviate",
+"w": "alleviate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "eradicate",
+"w": "eradicate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "exacerbate",
+"w": "exacerbate",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "tackle",
+"w": "tackle",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "advocate",
+"w": "advocate",
+"hint": "verb",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "undermine",
+"w": "undermine",
+"hint": "",
+"topic": "Society & politics",
+"slug": "society"
+},
+{
+"id": "reluctant",
+"w": "reluctant",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "considerate",
+"w": "considerate",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "compassionate",
+"w": "compassionate",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "empathetic",
+"w": "empathetic",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sympathetic",
+"w": "sympathetic",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "thoughtful",
+"w": "thoughtful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "selfless",
+"w": "selfless",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "self-centered",
+"w": "self-centered",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "conceited",
+"w": "conceited",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "arrogant",
+"w": "arrogant",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "humble",
+"w": "humble",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "modest",
+"w": "modest",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "pretentious",
+"w": "pretentious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "down-to-earth",
+"w": "down-to-earth",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "easygoing",
+"w": "easygoing",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "laid-back",
+"w": "laid-back",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "uptight",
+"w": "uptight",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "stubborn",
+"w": "stubborn",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "obstinate",
+"w": "obstinate",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "headstrong",
+"w": "headstrong",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "open-minded",
+"w": "open-minded",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "narrow-minded",
+"w": "narrow-minded",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "gullible",
+"w": "gullible",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "shrewd",
+"w": "shrewd",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "cunning",
+"w": "cunning",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sly",
+"w": "sly",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "deceitful",
+"w": "deceitful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sincere",
+"w": "sincere",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "genuine",
+"w": "genuine",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "candid",
+"w": "candid",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "blunt",
+"w": "blunt",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "tactful",
+"w": "tactful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "tactless",
+"w": "tactless",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "outspoken",
+"w": "outspoken",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "outgoing",
+"w": "outgoing",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "introverted",
+"w": "introverted",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "reserved",
+"w": "reserved",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "aloof",
+"w": "aloof",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "approachable",
+"w": "approachable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "charismatic",
+"w": "charismatic",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "quirky",
+"w": "quirky",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "eccentric",
+"w": "eccentric",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "diligent",
+"w": "diligent",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "conscientious",
+"w": "conscientious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "meticulous",
+"w": "meticulous",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sloppy",
+"w": "sloppy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "reckless",
+"w": "reckless",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "impulsive",
+"w": "impulsive",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "spontaneous",
+"w": "spontaneous",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "cautious",
+"w": "cautious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "wary",
+"w": "wary",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "skeptical",
+"w": "skeptical",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "cynical",
+"w": "cynical",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "temperamental",
+"w": "temperamental",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "moody",
+"w": "moody",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "irritable",
+"w": "irritable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "short-tempered",
+"w": "short-tempered",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "tolerant",
+"w": "tolerant",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "resentful",
+"w": "resentful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "grudge",
+"w": "grudge",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "envious",
+"w": "envious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "spiteful",
+"w": "spiteful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "vindictive",
+"w": "vindictive",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "forgiving",
+"w": "forgiving",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "affectionate",
+"w": "affectionate",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "caring",
+"w": "caring",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "clingy",
+"w": "clingy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "needy",
+"w": "needy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "self-assured",
+"w": "self-assured",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "self-conscious",
+"w": "self-conscious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "insecure",
+"w": "insecure",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "timid",
+"w": "timid",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "courageous",
+"w": "courageous",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "daring",
+"w": "daring",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "determined",
+"w": "determined",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "persistent",
+"w": "persistent",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "tenacious",
+"w": "tenacious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "perseverance",
+"w": "perseverance",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "thick-skinned",
+"w": "thick-skinned",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "touchy",
+"w": "touchy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "overwhelmed",
+"w": "overwhelmed",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "anxious",
+"w": "anxious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "apprehensive",
+"w": "apprehensive",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "uneasy",
+"w": "uneasy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "dread",
+"w": "dread",
+"hint": "verb",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "petrified",
+"w": "petrified",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "startled",
+"w": "startled",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "astonished",
+"w": "astonished",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "bewildered",
+"w": "bewildered",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "baffled",
+"w": "baffled",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "perplexed",
+"w": "perplexed",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "disoriented",
+"w": "disoriented",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "indifferent",
+"w": "indifferent",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "apathetic",
+"w": "apathetic",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "numb",
+"w": "numb",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "gloomy",
+"w": "gloomy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "miserable",
+"w": "miserable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "heartbroken",
+"w": "heartbroken",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "devastated",
+"w": "devastated",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "grief",
+"w": "grief",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "mourn",
+"w": "mourn",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "homesick",
+"w": "homesick",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "isolated",
+"w": "isolated",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "content",
+"w": "content",
+"hint": "adjective",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "delighted",
+"w": "delighted",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "thrilled",
+"w": "thrilled",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "ecstatic",
+"w": "ecstatic",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "elated",
+"w": "elated",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "relieved",
+"w": "relieved",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "grateful",
+"w": "grateful",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "ashamed",
+"w": "ashamed",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "humiliated",
+"w": "humiliated",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "mortified",
+"w": "mortified",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "guilt",
+"w": "guilt",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "remorse",
+"w": "remorse",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "regret",
+"w": "regret",
+"hint": "verb",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "exasperated",
+"w": "exasperated",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "furious",
+"w": "furious",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "livid",
+"w": "livid",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "fed-up",
+"w": "fed up",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "appalled",
+"w": "appalled",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "intimidating",
+"w": "intimidating",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "vulnerable",
+"w": "vulnerable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "composed",
+"w": "composed",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "levelheaded",
+"w": "levelheaded",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "absent-minded",
+"w": "absent-minded",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sensible",
+"w": "sensible",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "sensitive",
+"w": "sensitive",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "mature",
+"w": "mature",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "nosy",
+"w": "nosy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "bossy",
+"w": "bossy",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "soft-spoken",
+"w": "soft-spoken",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "dependable",
+"w": "dependable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "unreliable",
+"w": "unreliable",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "condescending",
+"w": "condescending",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "patronizing",
+"w": "patronizing",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "dismissive",
+"w": "dismissive",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "hypocritical",
+"w": "hypocritical",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "soulmate",
+"w": "soulmate",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "acquaintance",
+"w": "acquaintance",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "burnout",
+"w": "burnout",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "coping-mechanism",
+"w": "coping mechanism",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "peer-pressure",
+"w": "peer pressure",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "crave",
+"w": "crave",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "yearn",
+"w": "yearn",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "cherish",
+"w": "cherish",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "look-up-to",
+"w": "look up to",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "look-down-on",
+"w": "look down on",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "take-for-granted",
+"w": "take for granted",
+"hint": "",
+"topic": "People & feelings",
+"slug": "people"
+},
+{
+"id": "eventually",
+"w": "eventually",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "actually",
+"w": "actually",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "concede",
+"w": "concede",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "nuance",
+"w": "nuance",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "nevertheless",
+"w": "nevertheless",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "nonetheless",
+"w": "nonetheless",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "furthermore",
+"w": "furthermore",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "moreover",
+"w": "moreover",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "whereas",
+"w": "whereas",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "albeit",
+"w": "albeit",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "hence",
+"w": "hence",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "thereby",
+"w": "thereby",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "consequently",
+"w": "consequently",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "accordingly",
+"w": "accordingly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "subsequently",
+"w": "subsequently",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "conversely",
+"w": "conversely",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "regardless",
+"w": "regardless",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "notwithstanding",
+"w": "notwithstanding",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "provided-that",
+"w": "provided that",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "as-opposed-to",
+"w": "as opposed to",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "in-terms-of",
+"w": "in terms of",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "with-regard-to",
+"w": "with regard to",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "on-behalf-of",
+"w": "on behalf of",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "in-light-of",
+"w": "in light of",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "by-and-large",
+"w": "by and large",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "for-the-most-part",
+"w": "for the most part",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "arguably",
+"w": "arguably",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "supposedly",
+"w": "supposedly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "allegedly",
+"w": "allegedly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "presumably",
+"w": "presumably",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "evidently",
+"w": "evidently",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "undoubtedly",
+"w": "undoubtedly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "inevitably",
+"w": "inevitably",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "admittedly",
+"w": "admittedly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "merely",
+"w": "merely",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "barely",
+"w": "barely",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "hardly",
+"w": "hardly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "scarcely",
+"w": "scarcely",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "seldom",
+"w": "seldom",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "virtually",
+"w": "virtually",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "figuratively",
+"w": "figuratively",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "deliberately",
+"w": "deliberately",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "inadvertently",
+"w": "inadvertently",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "thoroughly",
+"w": "thoroughly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "blatantly",
+"w": "blatantly",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "notably",
+"w": "notably",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "primarily",
+"w": "primarily",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "respectively",
+"w": "respectively",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "simultaneously",
+"w": "simultaneously",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "ultimately",
+"w": "ultimately",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "initially",
+"w": "initially",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "assert",
+"w": "assert",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "maintain",
+"w": "maintain",
+"hint": "verb: claim",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "contend",
+"w": "contend",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "imply",
+"w": "imply",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "insinuate",
+"w": "insinuate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "hint",
+"w": "hint",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "emphasize",
+"w": "emphasize",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "stress",
+"w": "stress",
+"hint": "verb",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "underline",
+"w": "underline",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "point-out",
+"w": "point out",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "elaborate",
+"w": "elaborate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "clarify",
+"w": "clarify",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "illustrate",
+"w": "illustrate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "exemplify",
+"w": "exemplify",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "recap",
+"w": "recap",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "paraphrase",
+"w": "paraphrase",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "rephrase",
+"w": "rephrase",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "cite",
+"w": "cite",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "allude-to",
+"w": "allude to",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "bring-up",
+"w": "bring up",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "address",
+"w": "address",
+"hint": "verb: a problem",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "dodge-the-question",
+"w": "dodge the question",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "evasive",
+"w": "evasive",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "beat-around-the-bush",
+"w": "beat around the bush",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "get-to-the-point",
+"w": "get to the point",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "digress",
+"w": "digress",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "off-topic",
+"w": "off-topic",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "cut-someone-off",
+"w": "cut someone off",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "chime-in",
+"w": "chime in",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "back-up-speaking",
+"w": "back up",
+"hint": "a claim",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "justify",
+"w": "justify",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "rationale",
+"w": "rationale",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "compelling",
+"w": "compelling",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "convincing",
+"w": "convincing",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "dissuade",
+"w": "dissuade",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "flawed",
+"w": "flawed",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "misleading",
+"w": "misleading",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "far-from-it",
+"w": "far from it",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "contradict",
+"w": "contradict",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "counterargument",
+"w": "counterargument",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "rebuttal",
+"w": "rebuttal",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "oppose",
+"w": "oppose",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "dispute",
+"w": "dispute",
+"hint": "verb",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "overlook",
+"w": "overlook",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "take-into-account",
+"w": "take into account",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "contemplate",
+"w": "contemplate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "ponder",
+"w": "ponder",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "reckon",
+"w": "reckon",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "assume",
+"w": "assume",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "presume",
+"w": "presume",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "draw-a-conclusion",
+"w": "draw a conclusion",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "jump-to-conclusions",
+"w": "jump to conclusions",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "misinterpret",
+"w": "misinterpret",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "ambiguous",
+"w": "ambiguous",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "vague",
+"w": "vague",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "coherent",
+"w": "coherent",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "concise",
+"w": "concise",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "succinct",
+"w": "succinct",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "verbose",
+"w": "verbose",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "articulate",
+"w": "articulate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "eloquent",
+"w": "eloquent",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "stutter",
+"w": "stutter",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "mumble",
+"w": "mumble",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "exaggerate",
+"w": "exaggerate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "understatement",
+"w": "understatement",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "sarcastic",
+"w": "sarcastic",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "ironic",
+"w": "ironic",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "rhetorical-question",
+"w": "rhetorical question",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "analogy",
+"w": "analogy",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "metaphor",
+"w": "metaphor",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "anecdote",
+"w": "anecdote",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "common-ground",
+"w": "common ground",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "compromise-speaking",
+"w": "compromise",
+"hint": "verb",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "agree-to-disagree",
+"w": "agree to disagree",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "devils-advocate",
+"w": "devil's advocate",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "valid-point",
+"w": "valid point",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "double-edged-sword",
+"w": "double-edged sword",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "pros-and-cons",
+"w": "pros and cons",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "drawback",
+"w": "drawback",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "shortcoming",
+"w": "shortcoming",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "merit",
+"w": "merit",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "relevant",
+"w": "relevant",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "crucial",
+"w": "crucial",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "vital",
+"w": "vital",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "pivotal",
+"w": "pivotal",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "trivial",
+"w": "trivial",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "profound",
+"w": "profound",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "superficial",
+"w": "superficial",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "subjective",
+"w": "subjective",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "objective",
+"w": "objective",
+"hint": "adjective",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "reasonable",
+"w": "reasonable",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "absurd",
+"w": "absurd",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "ludicrous",
+"w": "ludicrous",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "preposterous",
+"w": "preposterous",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "insightful",
+"w": "insightful",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "sound",
+"w": "sound",
+"hint": "adjective: argument",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "to-some-extent",
+"w": "to some extent",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "so-to-speak",
+"w": "so to speak",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "on-the-contrary",
+"w": "on the contrary",
+"hint": "",
+"topic": "Speaking & arguing",
+"slug": "speaking"
+},
+{
+"id": "cut-corners",
+"w": "cut corners",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "hit-the-nail-on-the-head",
+"w": "hit the nail on the head",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "break-the-ice",
+"w": "break the ice",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "once-in-a-blue-moon",
+"w": "once in a blue moon",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "under-the-weather",
+"w": "under the weather",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "a-blessing-in-disguise",
+"w": "a blessing in disguise",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "bite-the-bullet",
+"w": "bite the bullet",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "call-it-a-day",
+"w": "call it a day",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-out-of-hand",
+"w": "get out of hand",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "on-the-same-page",
+"w": "on the same page",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "the-ball-is-in-your-court",
+"w": "the ball is in your court",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "back-to-square-one",
+"w": "back to square one",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "go-the-extra-mile",
+"w": "go the extra mile",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-the-hang-of",
+"w": "get the hang of",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "the-last-straw",
+"w": "the last straw",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "let-the-cat-out-of-the-bag",
+"w": "let the cat out of the bag",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "spill-the-beans",
+"w": "spill the beans",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "miss-the-boat",
+"w": "miss the boat",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "play-it-by-ear",
+"w": "play it by ear",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "pull-someones-leg",
+"w": "pull someone's leg",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "ring-a-bell",
+"w": "ring a bell",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "see-eye-to-eye",
+"w": "see eye to eye",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "sit-on-the-fence",
+"w": "sit on the fence",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "steal-someones-thunder",
+"w": "steal someone's thunder",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "take-it-with-a-grain-of-salt",
+"w": "take it with a grain of salt",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "the-tip-of-the-iceberg",
+"w": "the tip of the iceberg",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "through-thick-and-thin",
+"w": "through thick and thin",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "turn-a-blind-eye",
+"w": "turn a blind eye",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "up-in-the-air",
+"w": "up in the air",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "wrap-your-head-around",
+"w": "wrap your head around",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "rule-of-thumb",
+"w": "rule of thumb",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "elephant-in-the-room",
+"w": "elephant in the room",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "low-hanging-fruit",
+"w": "low-hanging fruit",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "move-the-needle",
+"w": "move the needle",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "learn-the-ropes",
+"w": "learn the ropes",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "keep-someone-in-the-loop",
+"w": "keep someone in the loop",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-the-ball-rolling",
+"w": "get the ball rolling",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "burn-bridges",
+"w": "burn bridges",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "bite-off-more-than-you-can-chew",
+"w": "bite off more than you can chew",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "cost-an-arm-and-a-leg",
+"w": "cost an arm and a leg",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "crunch-time",
+"w": "crunch time",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "down-the-road",
+"w": "down the road",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "drop-the-ball",
+"w": "drop the ball",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "face-the-music",
+"w": "face the music",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-cold-feet",
+"w": "get cold feet",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "give-someone-the-benefit-of-the-doubt",
+"w": "give someone the benefit of the doubt",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "go-down-the-rabbit-hole",
+"w": "go down the rabbit hole",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "have-a-lot-on-your-plate",
+"w": "have a lot on your plate",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "hit-the-ground-running",
+"w": "hit the ground running",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "in-a-nutshell",
+"w": "in a nutshell",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "in-hot-water",
+"w": "in hot water",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "in-the-long-run",
+"w": "in the long run",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "jump-on-the-bandwagon",
+"w": "jump on the bandwagon",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "keep-your-fingers-crossed",
+"w": "keep your fingers crossed",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "leave-no-stone-unturned",
+"w": "leave no stone unturned",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "long-shot",
+"w": "long shot",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "make-a-long-story-short",
+"w": "make a long story short",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "nip-it-in-the-bud",
+"w": "nip it in the bud",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "no-strings-attached",
+"w": "no strings attached",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "off-the-top-of-my-head",
+"w": "off the top of my head",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "out-of-the-blue",
+"w": "out of the blue",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "put-all-your-eggs-in-one-basket",
+"w": "put all your eggs in one basket",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "raise-the-bar",
+"w": "raise the bar",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "read-between-the-lines",
+"w": "read between the lines",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "rock-the-boat",
+"w": "rock the boat",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "second-nature",
+"w": "second nature",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "slip-my-mind",
+"w": "slip my mind",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "stand-your-ground",
+"w": "stand your ground",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "strike-a-balance",
+"w": "strike a balance",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "take-the-plunge",
+"w": "take the plunge",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "tie-up-loose-ends",
+"w": "tie up loose ends",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "touch-and-go",
+"w": "touch and go",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "twist-someones-arm",
+"w": "twist someone's arm",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "water-under-the-bridge",
+"w": "water under the bridge",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "your-guess-is-as-good-as-mine",
+"w": "your guess is as good as mine",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "come-up-with",
+"w": "come up with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "come-across",
+"w": "come across",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "come-down-to",
+"w": "come down to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "come-around",
+"w": "come around",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "carry-out",
+"w": "carry out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "bring-about",
+"w": "bring about",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "bring-down",
+"w": "bring down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "set-back",
+"w": "set back",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "set-off",
+"w": "set off",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "turn-down",
+"w": "turn down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "turn-out",
+"w": "turn out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "take-on",
+"w": "take on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "take-over",
+"w": "take over",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "take-up",
+"w": "take up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-by",
+"w": "get by",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-away-with",
+"w": "get away with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-around-to",
+"w": "get around to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "get-across",
+"w": "get across",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "put-up-with",
+"w": "put up with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "put-forward",
+"w": "put forward",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "put-together",
+"w": "put together",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "hold-on-to",
+"w": "hold on to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "hold-up",
+"w": "hold up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "break-down",
+"w": "break down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "run-into",
+"w": "run into",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "run-by",
+"w": "run by",
+"hint": "someone",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "run-through",
+"w": "run through",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "keep-up-with",
+"w": "keep up with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "keep-track-of",
+"w": "keep track of",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "keep-an-eye-on",
+"w": "keep an eye on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "live-up-to",
+"w": "live up to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "stick-to",
+"w": "stick to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "stand-out",
+"w": "stand out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "stand-up-for",
+"w": "stand up for",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "stand-for",
+"w": "stand for",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "step-up",
+"w": "step up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "step-down",
+"w": "step down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "sort-out",
+"w": "sort out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "phase-out",
+"w": "phase out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "rule-out",
+"w": "rule out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "zone-out",
+"w": "zone out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "opt-out",
+"w": "opt out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "drag-on",
+"w": "drag on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "fall-behind",
+"w": "fall behind",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "fall-through",
+"w": "fall through",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "fall-for",
+"w": "fall for",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "wind-up",
+"w": "wind up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "make-do-with",
+"w": "make do with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "make-sense-of",
+"w": "make sense of",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "narrow-down",
+"w": "narrow down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "pass-out",
+"w": "pass out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "pay-off-idioms",
+"w": "pay off",
+"hint": "effort",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "pin-down",
+"w": "pin down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "point-someone-in-the-right-direction",
+"w": "point someone in the right direction",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "tone-down",
+"w": "tone down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "touch-on",
+"w": "touch on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "wrap-up",
+"w": "wrap up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "weigh-in",
+"w": "weigh in",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "boil-down-to",
+"w": "boil down to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "brush-up-on",
+"w": "brush up on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "do-without",
+"w": "do without",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "drop-out",
+"w": "drop out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "follow-through",
+"w": "follow through",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "go-over",
+"w": "go over",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "go-through-with",
+"w": "go through with",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "iron-out",
+"w": "iron out",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "lean-on",
+"w": "lean on",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "mess-up",
+"w": "mess up",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "own-up-to",
+"w": "own up to",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "pull-off",
+"w": "pull off",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "scale-back",
+"w": "scale back",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "shy-away-from",
+"w": "shy away from",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "sleep-on-it",
+"w": "sleep on it",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "talk-someone-into",
+"w": "talk someone into",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "tip-off",
+"w": "tip off",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+},
+{
+"id": "back-down",
+"w": "back down",
+"hint": "",
+"topic": "Idioms & phrasal verbs",
+"slug": "idioms"
+}
+]

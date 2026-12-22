@@ -1,0 +1,3047 @@
+[
+{
+"id": "u-depend-on",
+"p": "depend [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-insist-on",
+"p": "insist [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-concentrate-on",
+"p": "concentrate [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-focus-on",
+"p": "focus [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-elaborate-on",
+"p": "elaborate [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-comment-on",
+"p": "comment [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-spend-money-on",
+"p": "spend money [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-congratulate-someone-on",
+"p": "congratulate someone [on]",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-blame-someone-for",
+"p": "blame someone [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-blame-something-on-someone",
+"p": "blame something [on] someone",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-apologize-for",
+"p": "apologize [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-apply-for-a-job",
+"p": "apply [for] a job",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-apply-to-a-company",
+"p": "apply [to] a company",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-ask-for-help",
+"p": "ask [for] help",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-search-for",
+"p": "search [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-wait-for",
+"p": "wait [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-pay-for",
+"p": "pay [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-account-for",
+"p": "account [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-opt-for",
+"p": "opt [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-strive-for",
+"p": "strive [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-vouch-for",
+"p": "vouch [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-long-for",
+"p": "long [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-compensate-for",
+"p": "compensate [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-thank-someone-for",
+"p": "thank someone [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-prepare-for",
+"p": "prepare [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-think-about-a-problem",
+"p": "think [about] a problem",
+"a": "about",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-think-of-an-idea",
+"p": "think [of] an idea",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-worry-about",
+"p": "worry [about]",
+"a": "about",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-complain-about",
+"p": "complain [about]",
+"a": "about",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-care-about",
+"p": "care [about]",
+"a": "about",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-remind-someone-of",
+"p": "remind someone [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-dream-of-doing",
+"p": "dream [of] doing",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-approve-of",
+"p": "approve [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-consist-of",
+"p": "consist [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-accuse-someone-of",
+"p": "accuse someone [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-get-rid-of",
+"p": "get rid [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-warn-someone-about",
+"p": "warn someone [about]",
+"a": "about",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-hear-from-a-friend",
+"p": "hear [from] a friend",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-hear-of-a-brand",
+"p": "hear [of] a brand",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-suffer-from",
+"p": "suffer [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-recover-from",
+"p": "recover [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-benefit-from",
+"p": "benefit [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-prevent-someone-from",
+"p": "prevent someone [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-stem-from",
+"p": "stem [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-refrain-from",
+"p": "refrain [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-differ-from",
+"p": "differ [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-distinguish-one-thing-from-another",
+"p": "distinguish one thing [from] another",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-result-from-a-cause",
+"p": "result [from] a cause",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-result-in-a-consequence",
+"p": "result [in] a consequence",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-believe-in",
+"p": "believe [in]",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-succeed-in",
+"p": "succeed [in]",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-participate-in",
+"p": "participate [in]",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-invest-in",
+"p": "invest [in]",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-specialize-in",
+"p": "specialize [in]",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-interfere-with",
+"p": "interfere [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-belong-to",
+"p": "belong [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-listen-to",
+"p": "listen [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-refer-to",
+"p": "refer [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-object-to",
+"p": "object [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-adapt-to",
+"p": "adapt [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-contribute-to",
+"p": "contribute [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-respond-to",
+"p": "respond [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-agree-with-a-person",
+"p": "agree [with] a person",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-agree-on-a-price",
+"p": "agree [on] a price",
+"a": "on",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-agree-to-a-proposal",
+"p": "agree [to] a proposal",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-argue-with-someone",
+"p": "argue [with] someone",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-compete-with",
+"p": "compete [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-cope-with",
+"p": "cope [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-comply-with",
+"p": "comply [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-provide-someone-with",
+"p": "provide someone [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-associate-something-with",
+"p": "associate something [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-coincide-with",
+"p": "coincide [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-look-for-your-keys",
+"p": "look [for] your keys",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-look-after-a-child",
+"p": "look [after] a child",
+"a": "after",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-laugh-at",
+"p": "laugh [at]",
+"a": "at",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-stare-at",
+"p": "stare [at]",
+"a": "at",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-glance-at",
+"p": "glance [at]",
+"a": "at",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-arrive-at-the-station",
+"p": "arrive [at] the station",
+"a": "at",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-arrive-in-a-city",
+"p": "arrive [in] a city",
+"a": "in",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-translate-into",
+"p": "translate [into]",
+"a": "into",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-divide-something-into",
+"p": "divide something [into]",
+"a": "into",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-protect-someone-from",
+"p": "protect someone [from]",
+"a": "from",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-discriminate-against",
+"p": "discriminate [against]",
+"a": "against",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-vote-for",
+"p": "vote [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-compare-something-to",
+"p": "compare something [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-lead-to",
+"p": "lead [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-introduce-someone-to",
+"p": "introduce someone [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-attribute-something-to",
+"p": "attribute something [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-subscribe-to",
+"p": "subscribe [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-stick-to",
+"p": "stick [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-amount-to",
+"p": "amount [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-devote-time-to",
+"p": "devote time [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-confess-to",
+"p": "confess [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-appeal-to",
+"p": "appeal [to]",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-mistake-someone-for",
+"p": "mistake someone [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-exchange-something-for",
+"p": "exchange something [for]",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-substitute-butter-for-oil",
+"p": "substitute butter [for] oil",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-charge-someone-with-a-crime",
+"p": "charge someone [with] a crime",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-charge-someone-for-a-service",
+"p": "charge someone [for] a service",
+"a": "for",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-explain-something-to-someone",
+"p": "explain something [to] someone",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-describe-something-to-someone",
+"p": "describe something [to] someone",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-suggest-something-to-someone",
+"p": "suggest something [to] someone",
+"a": "to",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-supply-a-company-with",
+"p": "supply a company [with]",
+"a": "with",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-rob-someone-of",
+"p": "rob someone [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-deprive-someone-of",
+"p": "deprive someone [of]",
+"a": "of",
+"group": "Verb + preposition",
+"slug": "verbs"
+},
+{
+"id": "u-interested-in",
+"p": "interested [in]",
+"a": "in",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-good-at",
+"p": "good [at]",
+"a": "at",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-afraid-of",
+"p": "afraid [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-aware-of",
+"p": "aware [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-proud-of",
+"p": "proud [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-capable-of",
+"p": "capable [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-jealous-of",
+"p": "jealous [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-tired-of",
+"p": "tired [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-fond-of",
+"p": "fond [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-full-of",
+"p": "full [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-guilty-of",
+"p": "guilty [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-typical-of",
+"p": "typical [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-independent-of",
+"p": "independent [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-ashamed-of",
+"p": "ashamed [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-short-of",
+"p": "short [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-skeptical-of",
+"p": "skeptical [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-critical-of",
+"p": "critical [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-famous-for",
+"p": "famous [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-responsible-for",
+"p": "responsible [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-suitable-for",
+"p": "suitable [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-eligible-for",
+"p": "eligible [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-grateful-for",
+"p": "grateful [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-ready-for",
+"p": "ready [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-late-for",
+"p": "late [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-liable-for",
+"p": "liable [for]",
+"a": "for",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-married-to",
+"p": "married [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-similar-to",
+"p": "similar [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-used-to-something",
+"p": "used [to] something",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-addicted-to",
+"p": "addicted [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-allergic-to",
+"p": "allergic [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-committed-to",
+"p": "committed [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-relevant-to",
+"p": "relevant [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-superior-to",
+"p": "superior [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-opposed-to",
+"p": "opposed [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-immune-to",
+"p": "immune [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-prone-to",
+"p": "prone [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-indifferent-to",
+"p": "indifferent [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-vulnerable-to",
+"p": "vulnerable [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-equivalent-to",
+"p": "equivalent [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-crucial-to",
+"p": "crucial [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-open-to",
+"p": "open [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-different-from",
+"p": "different [from]",
+"a": "from",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-absent-from",
+"p": "absent [from]",
+"a": "from",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-exempt-from",
+"p": "exempt [from]",
+"a": "from",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-angry-with-a-person",
+"p": "angry [with] a person",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-angry-about-a-situation",
+"p": "angry [about] a situation",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-satisfied-with",
+"p": "satisfied [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-familiar-with",
+"p": "familiar [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-compatible-with",
+"p": "compatible [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-consistent-with",
+"p": "consistent [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-obsessed-with",
+"p": "obsessed [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-fed-up-with",
+"p": "fed up [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-bored-with",
+"p": "bored [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-impressed-by",
+"p": "impressed [by]",
+"a": "by",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-surprised-by",
+"p": "surprised [by]",
+"a": "by",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-excited-about",
+"p": "excited [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-nervous-about",
+"p": "nervous [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-curious-about",
+"p": "curious [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-enthusiastic-about",
+"p": "enthusiastic [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-optimistic-about",
+"p": "optimistic [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-serious-about",
+"p": "serious [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-concerned-about",
+"p": "concerned [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-passionate-about",
+"p": "passionate [about]",
+"a": "about",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-based-on",
+"p": "based [on]",
+"a": "on",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-dependent-on",
+"p": "dependent [on]",
+"a": "on",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-keen-on",
+"p": "keen [on]",
+"a": "on",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-rich-in",
+"p": "rich [in]",
+"a": "in",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-fluent-in",
+"p": "fluent [in]",
+"a": "in",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-involved-in",
+"p": "involved [in]",
+"a": "in",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-engaged-to-a-person",
+"p": "engaged [to] a person",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-polite-to",
+"p": "polite [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-wrong-with",
+"p": "wrong [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-popular-with",
+"p": "popular [with]",
+"a": "with",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-close-to",
+"p": "close [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-far-from",
+"p": "far [from]",
+"a": "from",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-free-of-charge",
+"p": "free [of] charge",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-attached-to",
+"p": "attached [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-entitled-to",
+"p": "entitled [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-accustomed-to",
+"p": "accustomed [to]",
+"a": "to",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-envious-of",
+"p": "envious [of]",
+"a": "of",
+"group": "Adjective + preposition",
+"slug": "adjectives"
+},
+{
+"id": "u-reason-for",
+"p": "reason [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-demand-for",
+"p": "demand [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-need-for",
+"p": "need [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-respect-for",
+"p": "respect [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-responsibility-for",
+"p": "responsibility [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-request-for",
+"p": "request [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-reputation-for",
+"p": "reputation [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-preference-for",
+"p": "preference [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-excuse-for",
+"p": "excuse [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-cure-for",
+"p": "cure [for]",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-room-for-improvement",
+"p": "room [for] improvement",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-solution-to",
+"p": "solution [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-answer-to",
+"p": "answer [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-key-to-success",
+"p": "key [to] success",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-access-to",
+"p": "access [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-damage-to",
+"p": "damage [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-approach-to",
+"p": "approach [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-reaction-to",
+"p": "reaction [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-alternative-to",
+"p": "alternative [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-threat-to",
+"p": "threat [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-exception-to",
+"p": "exception [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-invitation-to",
+"p": "invitation [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-right-to",
+"p": "right [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-objection-to",
+"p": "objection [to]",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-increase-in-prices",
+"p": "increase [in] prices",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-increase-of-ten-percent",
+"p": "increase [of] ten percent",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-decrease-in",
+"p": "decrease [in]",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-change-in-behavior",
+"p": "change [in] behavior",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-interest-in",
+"p": "interest [in]",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-confidence-in",
+"p": "confidence [in]",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-advantage-of",
+"p": "advantage [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-example-of",
+"p": "example [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-cause-of",
+"p": "cause [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-lack-of",
+"p": "lack [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-knowledge-of",
+"p": "knowledge [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-risk-of",
+"p": "risk [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-fear-of",
+"p": "fear [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-possibility-of",
+"p": "possibility [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-habit-of",
+"p": "habit [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-cost-of",
+"p": "cost [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-proof-of",
+"p": "proof [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-impact-on",
+"p": "impact [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-effect-on",
+"p": "effect [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-influence-on",
+"p": "influence [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-emphasis-on",
+"p": "emphasis [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-ban-on",
+"p": "ban [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-tax-on",
+"p": "tax [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-attack-on",
+"p": "attack [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-advice-on",
+"p": "advice [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-relationship-with",
+"p": "relationship [with]",
+"a": "with",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-difference-between",
+"p": "difference [between]",
+"a": "between",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-connection-between",
+"p": "connection [between]",
+"a": "between",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-contact-with",
+"p": "contact [with]",
+"a": "with",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-problem-with",
+"p": "problem [with]",
+"a": "with",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-experience-with",
+"p": "experience [with]",
+"a": "with",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-concern-about",
+"p": "concern [about]",
+"a": "about",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-doubt-about",
+"p": "doubt [about]",
+"a": "about",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-question-about",
+"p": "question [about]",
+"a": "about",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-a-check-for-100-dollars",
+"p": "a check [for] 100 dollars",
+"a": "for",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-the-way-to-the-station",
+"p": "the way [to] the station",
+"a": "to",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-trust-in",
+"p": "trust [in]",
+"a": "in",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-insight-into",
+"p": "insight [into]",
+"a": "into",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-research-on",
+"p": "research [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-perspective-on",
+"p": "perspective [on]",
+"a": "on",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-a-victim-of",
+"p": "a victim [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-a-shortage-of",
+"p": "a shortage [of]",
+"a": "of",
+"group": "Noun + preposition",
+"slug": "nouns"
+},
+{
+"id": "u-enjoy-doing",
+"p": "enjoy [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-avoid-doing",
+"p": "avoid [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-suggest-doing",
+"p": "suggest [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-consider-doing",
+"p": "consider [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-finish-doing",
+"p": "finish [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-keep-doing",
+"p": "keep [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-mind-doing",
+"p": "mind [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-miss-doing",
+"p": "miss [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-practice-doing",
+"p": "practice [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-risk-doing",
+"p": "risk [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-deny-doing",
+"p": "deny [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-admit-doing",
+"p": "admit [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-postpone-doing",
+"p": "postpone [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-recommend-doing",
+"p": "recommend [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-involve-doing",
+"p": "involve [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-imagine-doing",
+"p": "imagine [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-give-up-doing",
+"p": "give up [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-cant-help-doing",
+"p": "can't help [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-worth-doing",
+"p": "be worth [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-have-trouble-doing",
+"p": "have trouble [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-spend-time-doing",
+"p": "spend time [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-look-forward-to-doing",
+"p": "look forward to [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-used-to-doing",
+"p": "be used to [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-used-to-do",
+"p": "used to [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-instead-of-doing",
+"p": "instead of [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-insist-on-doing",
+"p": "insist on [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-succeed-in-doing",
+"p": "succeed in [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-end-up-doing",
+"p": "end up [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-its-no-use-doing",
+"p": "it's no use [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-feel-like-doing",
+"p": "feel like [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-decide-to-do",
+"p": "decide [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-plan-to-do",
+"p": "plan [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-refuse-to-do",
+"p": "refuse [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-manage-to-do",
+"p": "manage [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-can-afford-to-do",
+"p": "can afford [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-offer-to-do",
+"p": "offer [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-promise-to-do",
+"p": "promise [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-tend-to-do",
+"p": "tend [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-fail-to-do",
+"p": "fail [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-pretend-to-do",
+"p": "pretend [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-threaten-to-do",
+"p": "threaten [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-hesitate-to-do",
+"p": "hesitate [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-happen-to-do",
+"p": "happen [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-expect-someone-to-do",
+"p": "expect someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-allow-someone-to-do",
+"p": "allow someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-encourage-someone-to-do",
+"p": "encourage someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-remind-someone-to-do",
+"p": "remind someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-advise-someone-to-do",
+"p": "advise someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-enable-someone-to-do",
+"p": "enable someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-want-someone-to-do",
+"p": "want someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-would-like-someone-to-do",
+"p": "would like someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-make-someone-do",
+"p": "make someone [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-let-someone-do",
+"p": "let someone [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-have-someone-do",
+"p": "have someone [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-had-better-do",
+"p": "had better [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-would-rather-do",
+"p": "would rather [do]",
+"a": "do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-stop-doing-a-habit",
+"p": "stop [doing] a habit",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-stop-to-do-something-else",
+"p": "stop [to do] something else",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-remember-to-do-a-task",
+"p": "remember [to do] a task",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-remember-doing-in-the-past",
+"p": "remember [doing] in the past",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-forget-to-do-a-task",
+"p": "forget [to do] a task",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-regret-doing-in-the-past",
+"p": "regret [doing] in the past",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-try-to-do-something-hard",
+"p": "try [to do] something hard",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-mean-to-do-on-purpose",
+"p": "mean [to do] on purpose",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-about-to-do",
+"p": "be about [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-supposed-to-do",
+"p": "be supposed [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-likely-to-do",
+"p": "be likely [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-prevent-someone-from-doing",
+"p": "prevent someone from [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-get-someone-to-do",
+"p": "get someone [to do]",
+"a": "to do",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-be-busy-doing",
+"p": "be busy [doing]",
+"a": "doing",
+"group": "Verb + -ing or to",
+"slug": "forms"
+},
+{
+"id": "u-discuss-no-prep-a-topic",
+"p": "discuss [–] a topic",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-enter-no-prep-a-room",
+"p": "enter [–] a room",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-marry-no-prep-someone",
+"p": "marry [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-approach-no-prep-someone",
+"p": "approach [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-contact-no-prep-someone",
+"p": "contact [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-lack-no-prep-experience",
+"p": "lack [–] experience",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-reach-no-prep-a-place",
+"p": "reach [–] a place",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-answer-no-prep-a-question",
+"p": "answer [–] a question",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-join-no-prep-a-club",
+"p": "join [–] a club",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-call-no-prep-someone",
+"p": "call [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-resemble-no-prep-someone",
+"p": "resemble [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-tell-no-prep-someone",
+"p": "tell [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-attend-no-prep-a-meeting",
+"p": "attend [–] a meeting",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-influence-no-prep-someone",
+"p": "influence [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-demand-no-prep-an-answer",
+"p": "demand [–] an answer",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-survive-no-prep-an-accident",
+"p": "survive [–] an accident",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-follow-no-prep-someone",
+"p": "follow [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-request-no-prep-a-refund",
+"p": "request [–] a refund",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-leave-no-prep-a-place",
+"p": "leave [–] a place",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-go-no-prep-home",
+"p": "go [–] home",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-affect-no-prep-someone",
+"p": "affect [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-obey-no-prep-someone",
+"p": "obey [–] someone",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-await-no-prep-a-reply",
+"p": "await [–] a reply",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-emphasize-no-prep-a-point",
+"p": "emphasize [–] a point",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-face-no-prep-a-problem",
+"p": "face [–] a problem",
+"a": "–",
+"group": "No preposition",
+"slug": "none"
+},
+{
+"id": "u-by-friday-deadline",
+"p": "[by] Friday (deadline)",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-until-friday-continuing",
+"p": "[until] Friday (continuing)",
+"a": "until",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-for-three-years",
+"p": "[for] three years",
+"a": "for",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-since-2020",
+"p": "[since] 2020",
+"a": "since",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-during-the-meeting",
+"p": "[during] the meeting",
+"a": "during",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-monday",
+"p": "[on] Monday",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-morning",
+"p": "[in] the morning",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-night",
+"p": "[at] night",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-weekend",
+"p": "[on] the weekend",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-summer",
+"p": "[in] summer",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-within-a-week",
+"p": "[within] a week",
+"a": "within",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-arrive-on-time",
+"p": "arrive [on] time",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-just-in-time",
+"p": "just [in] time",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-end-finally",
+"p": "[in] the end (finally)",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-the-end-of-the-movie",
+"p": "[at] the end of the movie",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-purpose",
+"p": "[on] purpose",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-by-accident",
+"p": "[by] accident",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-by-mistake",
+"p": "[by] mistake",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-charge-of",
+"p": "[in] charge of",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-average",
+"p": "[on] average",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-risk",
+"p": "[at] risk",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-advance",
+"p": "[in] advance",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-under-pressure",
+"p": "[under] pressure",
+"a": "under",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-short-notice",
+"p": "[on] short notice",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-a-hurry",
+"p": "[in] a hurry",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-a-house-for-sale",
+"p": "a house [for] sale",
+"a": "for",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-theory",
+"p": "[in] theory",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-person",
+"p": "[in] person",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-phone",
+"p": "[on] the phone",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-internet",
+"p": "[on] the internet",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-picture",
+"p": "[in] the picture",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-bus",
+"p": "[on] the bus",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-car",
+"p": "[in] the car",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-by-car",
+"p": "[by] car",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-foot",
+"p": "[on] foot",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-work",
+"p": "[at] work",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-vacation",
+"p": "[on] vacation",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-my-opinion",
+"p": "[in] my opinion",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-from-my-point-of-view",
+"p": "[from] my point of view",
+"a": "from",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-one-hand",
+"p": "[on] the one hand",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-other-words",
+"p": "[in] other words",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-to-some-extent",
+"p": "[to] some extent",
+"a": "to",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-first-glance",
+"p": "[at] first glance",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-long-run",
+"p": "[in] the long run",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-the-way",
+"p": "[on] the way",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-way-blocking",
+"p": "[in] the way (blocking)",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-least",
+"p": "[at] least",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-public",
+"p": "[in] public",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-strike",
+"p": "[on] strike",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-out-of-order",
+"p": "[out of] order",
+"a": "out of",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-the-age-of",
+"p": "[at] the age of",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-english",
+"p": "[in] English",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-a-book-by-an-author",
+"p": "a book [by] an author",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-page-10",
+"p": "[on] page 10",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-the-news",
+"p": "[in] the news",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-at-a-party",
+"p": "[at] a party",
+"a": "at",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-on-a-business-trip",
+"p": "[on] a business trip",
+"a": "on",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-in-cash",
+"p": "[in] cash",
+"a": "in",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-pay-by-credit-card",
+"p": "pay [by] credit card",
+"a": "by",
+"group": "Time, place & fixed phrases",
+"slug": "phrases"
+},
+{
+"id": "u-despite-the-rain",
+"p": "[despite] the rain",
+"a": "despite",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-in-spite-of",
+"p": "[in spite] of",
+"a": "in spite",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-because-of-the-rain",
+"p": "because [of] the rain",
+"a": "of",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-due-to",
+"p": "due [to]",
+"a": "to",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-according-to",
+"p": "according [to]",
+"a": "to",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-instead-of",
+"p": "instead [of]",
+"a": "of",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-apart-from",
+"p": "apart [from]",
+"a": "from",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-regardless-of",
+"p": "regardless [of]",
+"a": "of",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-in-addition-to",
+"p": "in addition [to]",
+"a": "to",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-thanks-to",
+"p": "thanks [to]",
+"a": "to",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-although-it-rained",
+"p": "[although] it rained",
+"a": "although",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-unless-you-hurry",
+"p": "[unless] you hurry",
+"a": "unless",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-as-long-as-you-pay",
+"p": "[as long as] you pay",
+"a": "as long as",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-in-case-it-rains",
+"p": "[in case] it rains",
+"a": "in case",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-as-a-doctor-job",
+"p": "[as] a doctor (job)",
+"a": "as",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-like-a-doctor-similar",
+"p": "[like] a doctor (similar)",
+"a": "like",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-better-than",
+"p": "better [than]",
+"a": "than",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-as-good-as",
+"p": "as good [as]",
+"a": "as",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-the-same-as",
+"p": "the same [as]",
+"a": "as",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-so-tired-that",
+"p": "[so] tired that",
+"a": "so",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-such-a-good-day-that",
+"p": "[such] a good day that",
+"a": "such",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-neither-a-nor-b",
+"p": "[neither] A nor B",
+"a": "neither",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-either-a-or-b",
+"p": "[either] A or B",
+"a": "either",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-prefer-tea-to-coffee",
+"p": "prefer tea [to] coffee",
+"a": "to",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-the-more-the-better",
+"p": "the more, [the] better",
+"a": "the",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-would-rather-x-than-y",
+"p": "would rather X [than] Y",
+"a": "than",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-whether-or-not",
+"p": "[whether] or not",
+"a": "whether",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-no-sooner-had-he-left-than",
+"p": "no sooner had he left [than]",
+"a": "than",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-while-i-was-driving",
+"p": "[while] I was driving",
+"a": "while",
+"group": "Linking words",
+"slug": "linking"
+},
+{
+"id": "u-as-soon-as-i-get-home",
+"p": "[as soon as] I get home",
+"a": "as soon as",
+"group": "Linking words",
+"slug": "linking"
+}
+]
