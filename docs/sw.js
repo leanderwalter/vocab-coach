@@ -1,5 +1,5 @@
 /* Offline cache. The page comes from the network first (so updates arrive at once), everything else from the cache. */
-const V='vocab-7b964ed43883',CORE=['./','./data-fddd28d5db.json','./manifest.webmanifest','./icon-192.png','./apple-touch-icon.png'];
+const V='vocab-3e7cc14835b5',CORE=['./','./data-fddd28d5db.json','./manifest.webmanifest','./icon-192.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(CORE.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('vocab-')&&x!==V&&x!=='vocab-fonts').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{const q=e.request,u=new URL(q.url);if(q.method!=='GET')return;

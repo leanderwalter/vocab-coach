@@ -185,7 +185,13 @@ const ls={get(k,d){try{const v=localStorage.getItem('vc.'+k);return v==null?d:JS
 const DEF={goal:10,cap:60,ug:5,acc:'us',auto:true,off:[],at:0};
 let dev=ls.get('dev','');if(!dev){dev=Math.random().toString(36).slice(2,8);ls.set('dev',dev)}
 let st=ls.get('state',null)||{app:'vocab-coach',v:1,cards:{},log:{},set:{...DEF}};st.set={...DEF,...st.set};
-const save=()=>ls.set('state',st);
+/* localStorage is written lazily by browsers, so a crash could lose the last answers. IndexedDB gets a copy that is flushed to disk at once; both are merged at the start. */
+const DBK={db:null,ok:false,busy:false,next:false,
+ async load(){try{this.db=await new Promise((y,n)=>{const r=indexedDB.open('vocab-coach',1);r.onupgradeneeded=()=>r.result.createObjectStore('kv');r.onsuccess=()=>y(r.result);r.onerror=n;r.onblocked=n;setTimeout(n,2500)});
+   const v=await new Promise((y,n)=>{const r=this.db.transaction('kv').objectStore('kv').get('state');r.onsuccess=()=>y(r.result);r.onerror=n;setTimeout(n,2500)});if(v)adopt(JSON.parse(v));this.ok=true}catch(e){}},
+ put(){if(!this.ok)return;if(this.busy){this.next=true;return}this.busy=true;const end=()=>{this.busy=false;if(this.next){this.next=false;this.put()}};
+  try{const t=this.db.transaction('kv','readwrite',{durability:'strict'});t.objectStore('kv').put(JSON.stringify(st),'state');t.oncomplete=t.onabort=end}catch(e){this.busy=false}}};
+const save=()=>{ls.set('state',st);DBK.put()};
 let W=[],U=[],byId={},T=[],G=[],tab='practice',ready=false;
 const today=()=>Core.dayOf(Date.now()),setOpt=(k,v)=>{st.set[k]=v;st.set.at=Date.now();save();syncSoon()};
 function L(){const d=today();const l=st.log[d]||(st.log[d]={});return l[dev]||(l[dev]={n:0,r:0,u:0,ok:0,t:0,ms:0,m:0})}
@@ -360,11 +366,12 @@ document.addEventListener('keydown',e=>{if($('#dlg').open||e.metaKey||e.ctrlKey|
  if(tab==='practice'&&P.x){if(sp){e.preventDefault();P.flip?P.cram&&rate(3):flip()}else if('1234'.includes(e.key)&&P.flip)rate(+e.key);else if(e.key==='p'&&$('#practice .ph'))say(P.x.w,$('#practice .ph'));else if(e.key==='z')undo()}
  else if(tab==='usage'&&Q.view==='practice'&&Q.x){if(Q.pick!=null){if(sp){e.preventDefault();nextU()}}else if('1234'.includes(e.key)){const b=$(`[data-o="${e.key-1}"]`);if(b)b.click()}}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(SY.t);sync()}else{P.t0=Q.t0=Date.now();if(ready&&P.day!==today()){P.done=0;P.x=null;P.flip=false;Q.x=null;build();render()}sync()}});
+addEventListener('online',()=>sync());
 addEventListener('storage',e=>{if(e.key==='vc.state'&&e.newValue){try{adopt(JSON.parse(e.newValue));refresh()}catch(x){}}});
 /* ---------- start ---------- */
 (async()=>{head();$('#practice').innerHTML='<p class="mu" style="text-align:center;padding:60px 0">Loading cards…</p>';
  try{const d=await fetch(DATA_URL).then(r=>{if(!r.ok)throw 0;return r.json()});W=d.words;U=d.usage;for(const x of[...W,...U])byId[x.id]=x;T=[...new Set(W.map(w=>w.topic))];G=[...new Set(U.map(u=>u.group))]}
  catch(e){$('#practice').innerHTML='<div class="col"><div class="card end"><h2>Cards did not load</h2><p class="mu">Check your connection and try again.</p><button class="btn" onclick="location.reload()">Try again</button></div></div>';return}
- ready=true;build();go(location.hash.slice(1)||'practice');renderSync();sync();if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})})();
+ await DBK.load();save();ready=true;build();go(location.hash.slice(1)||'practice');renderSync();sync();if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})})();
 if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});
 </script></body></html>

@@ -41,7 +41,8 @@ A day counts once the new words and due reviews of that day are finished. Usage 
 - Same method as the chess coach: one private Gist in your GitHub account, access token with only the `gist` permission, entered once per device.
 - Only progress and settings are synced; the cards are part of the app.
 - Merging without losing anything: per card the latest review wins; daily counts are kept per device and added up.
-- Works offline, syncs when opened, after a session and via button. Without a token the app still works on one device.
+- Works offline, syncs when opened, when the connection returns, after a session and via button. Without a token the app still works on one device.
+- On the device, every answer is saved twice: localStorage and an IndexedDB copy that is flushed to disk at once (survives a crash). Both are merged at the start.
 - The token is stored only on the device, never in the public repo.
 
 ## Technology
