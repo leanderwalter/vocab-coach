@@ -3,7 +3,7 @@
 ## Tabs
 Coach, Usage, **Practice** (middle), Phrases, Dashboard. The search icon at the top right opens all words. Settings and sync are behind the icon at the top right.
 
-- **Practice**: today's words and phrases, one at a time. About three in ten new cards are phrases.
+- **Practice**: today's words and phrases, one at a time. About three in ten new cards are phrases. The row of topics on top starts a session with only that topic (what is due there plus today's new cards, five more once the daily goal is reached). It counts for the day; "Mix" goes back, and a new day starts with the mix.
 - **Usage**: what comes after the word (reason *for*, enjoy *doing*, discuss *nothing*). Multiple choice, plus a list to look things up.
 - **Coach**: streak, today's plan, new words per day, limits, topics, one tip from your own numbers.
 - **Dashboard**: week / month / 12 weeks with axis and numbers, comparison with the period before, coming reviews, status, topics.

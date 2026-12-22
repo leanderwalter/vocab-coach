@@ -4,6 +4,7 @@ English vocabulary for B2 to C1 and beyond, for German speakers. **Open the app:
 
 - 1,473 words, idioms and phrasal verbs in 10 topics, with plain-English meaning, German, usage, word partners and examples
 - 200 phrases native speakers use ("We're all in the same boat"), mixed into the daily practice
+- Practice the daily mix or tap one topic
 - 435 usage patterns: which preposition or verb form comes next, with three practice sentences each
 - Spaced repetition with FSRS-6, a daily limit and at most two repeats on the same day
 - Pronunciation with the voices on your device, American or British
