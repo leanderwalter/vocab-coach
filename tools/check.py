@@ -15,7 +15,8 @@ def check(slug):
         if i not in want:E('id not in word list');continue
         if i in seen:E('duplicate')
         seen.add(i)
-        for k in('w','pos','us','de','df','use','col','ex'):
+        ph=slug=='phrases'
+        for k in('w','pos','de','df','use','col','ex')+(()if ph else('us',)):
             if not c.get(k):E('missing '+k)
         if set(c)-{'id','w','pos','us','uk','de','df','use','col','ex','wo'}:E('unknown field '+str(set(c)))
         for k in('de','df','use','wo'):
@@ -25,11 +26,12 @@ def check(slug):
             if len(re.findall(r'\*[^*]+\*',e))!=1 or e.count('*')!=2:E('example needs exactly one *marked* target: '+e)
             if len(e)>LIM['ex']+2:E(f'example too long ({len(e)}): '+e)
             if not re.search(r'[.!?]["”’]?$',e):E('example without end punctuation: '+e)
-        if not 2<=len(c.get('col',[]))<=3:E('needs 2-3 col')
+        if not(1 if ph else 2)<=len(c.get('col',[]))<=3:E('needs 2-3 col')
+        if c.get('w')!=want[i]['w']:E('w differs from word list')
         for k in('us','uk'):
             bad=set(c.get(k,''))-IPA
             if bad:E(f'{k} has unexpected symbols {bad}')
-        if c.get('uk')==c.get('us'):E('uk same as us: leave uk out')
+        if c.get('uk') and c.get('uk')==c.get('us'):E('uk same as us: leave uk out')
         if any('—' in str(v) for v in c.values()):E('no em dashes')
     for i in want:
         if i not in seen:err.append(i+': card missing')

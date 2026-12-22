@@ -10309,5 +10309,1605 @@
 "hint": "",
 "topic": "Idioms & phrasal verbs",
 "slug": "idioms"
+},
+{
+"id": "were-all-in-the-same-boat",
+"w": "We're all in the same boat",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "im-with-you-on-that",
+"w": "I'm with you on that",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "you-took-the-words-right-out-of-my-mouth",
+"w": "You took the words right out of my mouth",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "you-can-say-that-again",
+"w": "You can say that again",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "tell-me-about-it",
+"w": "Tell me about it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "that-makes-two-of-us",
+"w": "That makes two of us",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "fair-enough",
+"w": "Fair enough",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "i-couldnt-agree-more",
+"w": "I couldn't agree more",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "great-minds-think-alike",
+"w": "Great minds think alike",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "count-me-in",
+"w": "Count me in",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "im-all-for-it",
+"w": "I'm all for it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "im-all-ears",
+"w": "I'm all ears",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "youve-got-a-point",
+"w": "You've got a point",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "were-in-this-together",
+"w": "We're in this together",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "lets-meet-in-the-middle",
+"w": "Let's meet in the middle",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "ive-got-your-back",
+"w": "I've got your back",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "works-for-me",
+"w": "Works for me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "im-down-for-that",
+"w": "I'm down for that",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "suit-yourself",
+"w": "Suit yourself",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "you-scratch-my-back-ill-scratch-yours",
+"w": "You scratch my back, I'll scratch yours",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "it-takes-two-to-tango",
+"w": "It takes two to tango",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "two-heads-are-better-than-one",
+"w": "Two heads are better than one",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "lets-put-our-heads-together",
+"w": "Let's put our heads together",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "ill-take-your-word-for-it",
+"w": "I'll take your word for it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "now-youre-talking",
+"w": "Now you're talking",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Agreeing & teaming up"
+},
+{
+"id": "youve-got-to-be-kidding-me",
+"w": "You've got to be kidding me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "i-didnt-see-that-coming",
+"w": "I didn't see that coming",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "what-are-the-odds",
+"w": "What are the odds?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "thats-a-weight-off-my-shoulders",
+"w": "That's a weight off my shoulders",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "good-for-you",
+"w": "Good for you",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "serves-him-right",
+"w": "Serves him right",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "give-me-a-break",
+"w": "Give me a break",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "it-blew-my-mind",
+"w": "It blew my mind",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "thats-a-bit-of-a-stretch",
+"w": "That's a bit of a stretch",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "its-not-my-cup-of-tea",
+"w": "It's not my cup of tea",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "i-cant-get-enough-of-it",
+"w": "I can't get enough of it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "its-grown-on-me",
+"w": "It's grown on me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "who-would-have-thought",
+"w": "Who would have thought?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "that-hits-close-to-home",
+"w": "That hits close to home",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "easier-said-than-done",
+"w": "Easier said than done",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "it-is-what-it-is",
+"w": "It is what it is",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "speak-of-the-devil",
+"w": "Speak of the devil",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "look-whos-talking",
+"w": "Look who's talking",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "what-a-small-world",
+"w": "What a small world",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "too-good-to-be-true",
+"w": "Too good to be true",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "you-cant-make-this-stuff-up",
+"w": "You can't make this stuff up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "im-speechless",
+"w": "I'm speechless",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "thats-the-last-thing-i-need",
+"w": "That's the last thing I need",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "dont-get-me-started",
+"w": "Don't get me started",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "you-had-one-job",
+"w": "You had one job",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Reacting"
+},
+{
+"id": "if-you-ask-me",
+"w": "If you ask me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "the-way-i-see-it",
+"w": "The way I see it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "dont-take-this-the-wrong-way",
+"w": "Don't take this the wrong way",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "with-all-due-respect",
+"w": "With all due respect",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "correct-me-if-im-wrong",
+"w": "Correct me if I'm wrong",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "i-hate-to-break-it-to-you",
+"w": "I hate to break it to you",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "lets-face-it",
+"w": "Let's face it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "at-the-end-of-the-day",
+"w": "At the end of the day",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "when-all-is-said-and-done",
+"w": "When all is said and done",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "for-what-its-worth",
+"w": "For what it's worth",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "not-that-i-know-of",
+"w": "Not that I know of",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "as-far-as-im-concerned",
+"w": "As far as I'm concerned",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "i-wouldnt-go-that-far",
+"w": "I wouldn't go that far",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "it-goes-without-saying",
+"w": "It goes without saying",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "needless-to-say",
+"w": "Needless to say",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "believe-it-or-not",
+"w": "Believe it or not",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "im-not-going-to-lie",
+"w": "I'm not going to lie",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "no-offense-but",
+"w": "No offense, but",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "between-you-and-me",
+"w": "Between you and me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "if-im-not-mistaken",
+"w": "If I'm not mistaken",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "thats-beside-the-point",
+"w": "That's beside the point",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "heres-the-thing",
+"w": "Here's the thing",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "mark-my-words",
+"w": "Mark my words",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "i-beg-to-differ",
+"w": "I beg to differ",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "i-could-go-either-way",
+"w": "I could go either way",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Honest opinions"
+},
+{
+"id": "lets-circle-back-to-that",
+"w": "Let's circle back to that",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "lets-take-this-offline",
+"w": "Let's take this offline",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "ill-get-back-to-you-on-that",
+"w": "I'll get back to you on that",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "can-you-walk-me-through-it",
+"w": "Can you walk me through it?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "im-swamped",
+"w": "I'm swamped",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "im-tied-up-at-the-moment",
+"w": "I'm tied up at the moment",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "my-hands-are-tied",
+"w": "My hands are tied",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "it-fell-through-the-cracks",
+"w": "It fell through the cracks",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "lets-cut-to-the-chase",
+"w": "Let's cut to the chase",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "whats-the-bottom-line",
+"w": "What's the bottom line?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "ill-take-it-from-here",
+"w": "I'll take it from here",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "im-on-it",
+"w": "I'm on it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "keep-up-the-good-work",
+"w": "Keep up the good work",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "give-me-a-heads-up",
+"w": "Give me a heads-up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "thats-above-my-pay-grade",
+"w": "That's above my pay grade",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "its-a-no-brainer",
+"w": "It's a no-brainer",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "pick-your-battles",
+"w": "Pick your battles",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "the-clock-is-ticking",
+"w": "The clock is ticking",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "lets-not-reinvent-the-wheel",
+"w": "Let's not reinvent the wheel",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "put-it-on-the-back-burner",
+"w": "Put it on the back burner",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "were-not-out-of-the-woods-yet",
+"w": "We're not out of the woods yet",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "bring-something-to-the-table",
+"w": "Bring something to the table",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "wear-many-hats",
+"w": "Wear many hats",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "get-the-green-light",
+"w": "Get the green light",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "a-tough-nut-to-crack",
+"w": "A tough nut to crack",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "At work"
+},
+{
+"id": "my-bad",
+"w": "My bad",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "thats-on-me",
+"w": "That's on me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "i-stand-corrected",
+"w": "I stand corrected",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "its-a-slippery-slope",
+"w": "It's a slippery slope",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "weve-hit-a-wall",
+"w": "We've hit a wall",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "it-backfired",
+"w": "It backfired",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "add-fuel-to-the-fire",
+"w": "Add fuel to the fire",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "make-a-mountain-out-of-a-molehill",
+"w": "Make a mountain out of a molehill",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "shoot-yourself-in-the-foot",
+"w": "Shoot yourself in the foot",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "between-a-rock-and-a-hard-place",
+"w": "Between a rock and a hard place",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "the-damage-is-done",
+"w": "The damage is done",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "i-learned-it-the-hard-way",
+"w": "I learned it the hard way",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "no-use-crying-over-spilled-milk",
+"w": "No use crying over spilled milk",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "it-was-a-wake-up-call",
+"w": "It was a wake-up call",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "its-not-rocket-science",
+"w": "It's not rocket science",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "i-cant-put-my-finger-on-it",
+"w": "I can't put my finger on it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "it-came-back-to-bite-me",
+"w": "It came back to bite me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "im-in-over-my-head",
+"w": "I'm in over my head",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "open-a-can-of-worms",
+"w": "Open a can of worms",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "a-recipe-for-disaster",
+"w": "A recipe for disaster",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "get-to-the-bottom-of-it",
+"w": "Get to the bottom of it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "its-a-vicious-circle",
+"w": "It's a vicious circle",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "im-at-my-wits-end",
+"w": "I'm at my wits' end",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "i-lost-my-train-of-thought",
+"w": "I lost my train of thought",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "thats-where-i-draw-the-line",
+"w": "That's where I draw the line",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Problems & mistakes"
+},
+{
+"id": "hang-in-there",
+"w": "Hang in there",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "youve-got-this",
+"w": "You've got this",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "give-it-a-shot",
+"w": "Give it a shot",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "go-for-it",
+"w": "Go for it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "dont-sweat-it",
+"w": "Don't sweat it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "one-step-at-a-time",
+"w": "One step at a time",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "practice-makes-perfect",
+"w": "Practice makes perfect",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "rome-wasnt-built-in-a-day",
+"w": "Rome wasn't built in a day",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "better-late-than-never",
+"w": "Better late than never",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "better-safe-than-sorry",
+"w": "Better safe than sorry",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "dont-judge-a-book-by-its-cover",
+"w": "Don't judge a book by its cover",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "no-pain-no-gain",
+"w": "No pain, no gain",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "dont-beat-yourself-up",
+"w": "Don't beat yourself up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "theres-light-at-the-end-of-the-tunnel",
+"w": "There's light at the end of the tunnel",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "go-with-your-gut",
+"w": "Go with your gut",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "dont-get-your-hopes-up",
+"w": "Don't get your hopes up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "dont-hold-your-breath",
+"w": "Don't hold your breath",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "look-on-the-bright-side",
+"w": "Look on the bright side",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "you-live-and-learn",
+"w": "You live and learn",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "every-cloud-has-a-silver-lining",
+"w": "Every cloud has a silver lining",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "where-theres-a-will-theres-a-way",
+"w": "Where there's a will, there's a way",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "keep-your-chin-up",
+"w": "Keep your chin up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "cut-yourself-some-slack",
+"w": "Cut yourself some slack",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "stay-on-top-of-it",
+"w": "Stay on top of it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "easy-does-it",
+"w": "Easy does it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Encouragement & advice"
+},
+{
+"id": "long-time-no-see",
+"w": "Long time no see",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "what-have-you-been-up-to",
+"w": "What have you been up to?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "id-better-get-going",
+"w": "I'd better get going",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "make-yourself-at-home",
+"w": "Make yourself at home",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "help-yourself",
+"w": "Help yourself",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "ill-let-you-go",
+"w": "I'll let you go",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "dont-be-a-stranger",
+"w": "Don't be a stranger",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "its-on-me",
+"w": "It's on me",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "lets-grab-a-bite",
+"w": "Let's grab a bite",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "can-i-take-a-rain-check",
+"w": "Can I take a rain check?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "im-running-late",
+"w": "I'm running late",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "does-that-work-for-you",
+"w": "Does that work for you?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "what-do-you-do-for-a-living",
+"w": "What do you do for a living?",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "we-hit-it-off",
+"w": "We hit it off",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "i-lost-track-of-time",
+"w": "I lost track of time",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "time-flies",
+"w": "Time flies",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "sorry-to-keep-you-waiting",
+"w": "Sorry to keep you waiting",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "excuse-the-mess",
+"w": "Excuse the mess",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "the-more-the-merrier",
+"w": "The more, the merrier",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "i-owe-you-one",
+"w": "I owe you one",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "dont-mention-it",
+"w": "Don't mention it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "you-shouldnt-have",
+"w": "You shouldn't have",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "i-could-eat-a-horse",
+"w": "I could eat a horse",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "i-slept-like-a-log",
+"w": "I slept like a log",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "hit-the-road",
+"w": "Hit the road",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Small talk & social life"
+},
+{
+"id": "its-now-or-never",
+"w": "It's now or never",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "lets-see-how-it-goes",
+"w": "Let's see how it goes",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "only-time-will-tell",
+"w": "Only time will tell",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "well-cross-that-bridge-when-we-come-to-it",
+"w": "We'll cross that bridge when we come to it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "sooner-or-later",
+"w": "Sooner or later",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "in-the-blink-of-an-eye",
+"w": "In the blink of an eye",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "its-only-a-matter-of-time",
+"w": "It's only a matter of time",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "the-skys-the-limit",
+"w": "The sky's the limit",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "im-having-second-thoughts",
+"w": "I'm having second thoughts",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "have-a-change-of-heart",
+"w": "Have a change of heart",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "on-the-spur-of-the-moment",
+"w": "On the spur of the moment",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "that-ship-has-sailed",
+"w": "That ship has sailed",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "its-a-toss-up",
+"w": "It's a toss-up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "i-have-mixed-feelings-about-it",
+"w": "I have mixed feelings about it",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "theres-no-turning-back",
+"w": "There's no turning back",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "something-came-up",
+"w": "Something came up",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "so-far-so-good",
+"w": "So far, so good",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "its-about-time",
+"w": "It's about time",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "a-stones-throw-away",
+"w": "A stone's throw away",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "once-and-for-all",
+"w": "Once and for all",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "not-in-a-million-years",
+"w": "Not in a million years",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "over-my-dead-body",
+"w": "Over my dead body",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "hedge-your-bets",
+"w": "Hedge your bets",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "by-the-skin-of-your-teeth",
+"w": "By the skin of your teeth",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
+},
+{
+"id": "go-with-the-flow",
+"w": "Go with the flow",
+"hint": "",
+"topic": "Native phrases",
+"slug": "phrases",
+"group": "Time, chance & decisions"
 }
 ]

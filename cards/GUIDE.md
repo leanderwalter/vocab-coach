@@ -20,6 +20,17 @@ Take the words from `cards/words.json` where `slug` is yours. `hint` tells you w
 - Everything must be factually right. If unsure of a pronunciation or a claim, use the safe version.
 - Check with `python3 tools/check.py <slug>` until it shows 0 problems.
 
+## Native phrases: `cards/phrases-1.json`, ... (slug `phrases`)
+Same format and rules as word cards, with these differences:
+```json
+{"id":"were-all-in-the-same-boat","w":"We're all in the same boat","pos":"phrase","de":"Wir sitzen alle im selben Boot","df":"we all have the same problem, so nobody is alone with it","use":"Friendly and comforting. Neutral, fine at work too.","col":["We're in this together"],"ex":["Nobody understands the new software yet. *We're all in the same boat*.","Rents went up for everyone, so *we're all in the same boat*."]}
+```
+- No `us`/`uk`. `w` exactly as in words.json. `pos` is always "phrase".
+- `de`: what a German would really say in that situation, not a word-for-word translation.
+- `df`: what the speaker means. `use`: tone and situation (casual, polite, only with friends, slightly rude, US or UK...). This matters most.
+- `col`: 1-2 other natural ways to say the same thing.
+- `ex`: spoken, natural situations, mini dialogs are welcome ("I'm exhausted." "*Tell me about it*."). Mark the whole phrase as one stretch; small changes are fine (my/your, tense, lower case).
+
 ## Usage patterns: `cards/usage-<slug>-1.json`, ... (JSON array)
 Take the patterns from `cards/patternwords.json` where `slug` is yours. `p` shows the pattern, the part in [brackets] is the answer `a`. Text in (round brackets) or the words around it tell you which meaning.
 ```json

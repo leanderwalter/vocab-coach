@@ -3,6 +3,7 @@
 English vocabulary for B2 to C1 and beyond, for German speakers. **Open the app: https://leanderwalter.github.io/vocab-coach/**
 
 - 1,473 words, idioms and phrasal verbs in 10 topics, with plain-English meaning, German, usage, word partners and examples
+- 200 phrases native speakers use ("We're all in the same boat"), mixed into the daily practice
 - 435 usage patterns: which preposition or verb form comes next, with three practice sentences each
 - Spaced repetition with FSRS-6, a daily limit and at most two repeats on the same day
 - Pronunciation with the voices on your device, American or British
@@ -14,7 +15,7 @@ Open the link. iPhone: Share → *Add to Home Screen*. Android: menu → *Instal
 ## Structure
 ```
 cards/   word list, pattern list, finished cards (JSON), GUIDE.md for writing new ones
-src/     core.js (scheduler, plan, streak, merge), app.js, style.css, page.html, sw.js
+src/     core.js (scheduler, plan, streak, merge), app.js, phrases.js, style.css, page.html, sw.js
 tools/   word list -> ids, card checks, icons
 tests/   node --test tests/*.test.js
 docs/    built site, served by GitHub Pages

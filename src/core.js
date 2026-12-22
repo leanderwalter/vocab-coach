@@ -30,11 +30,12 @@ const stage=c=>c&&c.n>=2&&c.s>=7?'p':'r';
 const status=c=>!c||!c.n?'new':c.s<7?'learning':c.s<30?'known':'mastered';
 const sum=(L,k)=>Object.values(L||{}).reduce((a,e)=>a+(e[k]||0),0);
 const isDone=L=>Object.values(L||{}).some(e=>e.f);
-/* today's list. kind: 'w' words or 'u' usage */
+/* today's list. mix(item) marks phrases: about three in ten new cards are phrases */
 function plan(items,cards,o){const{day,goal,cap,didNew,didRev,on}=o,due=[],again=[],fresh=[];
  for(const it of items){const c=cards[it.id];
   if(c&&c.n){if(c.u<=day)(c.l===day?again:due).push(it)}else if(!on||on(it))fresh.push(it)}
  due.sort((a,b)=>cards[a.id].u-cards[b.id].u||hash(a.id)-hash(b.id));fresh.sort((a,b)=>hash(a.id)-hash(b.id));
+ if(o.mix){const k=new Map();let w=0,p=0;for(const it of fresh)k.set(it,o.mix(it)?(p+++.5)/.3:(w+++.5)/.7);fresh.sort((a,b)=>k.get(a)-k.get(b))}
  const D=due.slice(0,Math.max(0,cap-didRev)),N=fresh.slice(0,Math.max(0,goal-didNew)),q=[],T=D.length+N.length;
  for(let i=0,d=0,n=0;i<T;i++)q.push(n<N.length&&(d>=D.length||(n+.5)/N.length<=(i+.5)/T)?N[n++]:D[d++]);
  return{q:q.concat(again),due:D.length,fresh:N.length,again:again.length,waiting:due.length-D.length,left:fresh.length}}

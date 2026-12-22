@@ -1,13 +1,14 @@
 # Vocab Coach: how it is meant to work
 
 ## Tabs
-Coach, Usage, **Practice** (middle), Dashboard, Words. Settings and sync are behind the icon at the top right.
+Coach, Usage, **Practice** (middle), Phrases, Dashboard. The search icon at the top right opens all words. Settings and sync are behind the icon at the top right.
 
-- **Practice**: today's word cards, one at a time.
+- **Practice**: today's words and phrases, one at a time. About three in ten new cards are phrases.
 - **Usage**: what comes after the word (reason *for*, enjoy *doing*, discuss *nothing*). Multiple choice, plus a list to look things up.
 - **Coach**: streak, today's plan, new words per day, limits, topics, one tip from your own numbers.
 - **Dashboard**: week / month / 12 weeks with axis and numbers, comparison with the period before, coming reviews, status, topics.
-- **Words**: all cards with search and filters.
+- **Phrases**: 200 things native speakers say, grouped by situation, with search and a phrases-only session (what is due plus five new ones; counts for the day like normal practice).
+- **Words** (search icon): all cards with search and filters.
 
 Look: same visual language as the chess coach, in blue. Little text on screen; details only on tap. No CEFR levels in the app.
 
@@ -15,6 +16,7 @@ Look: same visual language as the chess coach, in blue. Little text on screen; d
 Each card has: word, part of speech, topic, phonetics US + UK, meaning in plain English, German, **how to use it** (register, grammar, difference to the basic word), 2-3 typical word partners, 2 example sentences, and a **Watch out** note where German speakers go wrong (false friends such as *eventually*, prepositions, stress).
 
 - 1,473 words in 10 topics, about 150 each: Business, Money & economy, Science, Technology, Everyday life, Entertainment & culture, Society & politics, People & feelings, Speaking & arguing, Idioms & phrasal verbs.
+- 200 phrases in 8 situations, 25 each. No phonetics; similar phrases instead of word partners.
 - Chosen for usefulness: words that educated speakers really use, no dictionary curiosities.
 - Checks: script for duplicates, missing fields, every example marks its target; one rereading pass; American phonetics compared with the CMU dictionary. The cards are written by Claude, not taken from a dictionary, so every card has a link to report a mistake.
 
